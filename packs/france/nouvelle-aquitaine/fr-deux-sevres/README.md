@@ -1,6 +1,6 @@
 # Deux-Sèvres
 
-Pack `fr-deux-sevres` · version 1.0.0 · grille 200 m · France › Nouvelle-Aquitaine
+Pack `fr-deux-sevres` · version 1.0.1 · grille 200 m · France › Nouvelle-Aquitaine
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 

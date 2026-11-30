@@ -14,7 +14,7 @@ Two files describe rather than delimit, and come from Wikimedia:
 - `zone-info.json` — each zone's item, names, population and area from
   **Wikidata**, available under [CC0](https://creativecommons.org/publicdomain/zero/1.0/).
 - `curiosities.json` — titles and coordinates of geolocated **Wikipedia**
-  articles (French and English), whose text is available under
+  articles (French, English and Spanish), whose text is available under
   [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); each entry
   links back to its article. Its `facts` (types, heritage status, state of use)
   come from **Wikidata**, under CC0.

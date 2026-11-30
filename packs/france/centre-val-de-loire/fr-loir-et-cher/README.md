@@ -1,6 +1,6 @@
 # Loir-et-Cher
 
-Pack `fr-loir-et-cher` · version 1.0.0 · grille 200 m · France › Centre-Val de Loire
+Pack `fr-loir-et-cher` · version 1.0.1 · grille 200 m · France › Centre-Val de Loire
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
