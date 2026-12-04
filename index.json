@@ -2,6 +2,126 @@
   "formatVersion": 1,
   "packs": [
     {
+      "id": "au-adelaide",
+      "name": "Adélaïde",
+      "groups": [
+        "Australie",
+        "Australie-Méridionale"
+      ],
+      "country": "Australie",
+      "region": "Australie-Méridionale",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        138.436123,
+        -35.350296,
+        139.044007,
+        -34.572242
+      ],
+      "zoneCount": 486,
+      "footprint": {
+        "cols": 61,
+        "rows": 96,
+        "cells": "eAAAAAAAAAPgAAAAAAAAH4AAAAAAAAD/AAAAAAAAB/4AAAAAAAA/+AAAAAAAAf/wAAAAAAAP/8AAAAAAAH/+AAAAAAAD//gAAAAAAA//4AAAAAAAP/+AAAAAAAH//AAAAAAAD//wAAAAAAB//8AAAAAAA//+AAAAAAAf//AAAAAAAP//4gAAAAAH///wAAAAAD///4AAAAAB///8AAAAAA///+AAAAAAf///gAAAAAP///wAAAAAH///4AAAAAD///8AAAAAB///8AAAAAA///+AAAAAAf//8AAAAAAP///4AAAAAD///8AAAAAB///+AAAAAAf///AAAAAAH9//4AAAAAD+//8AAAAAA////gAAAAAf///wAAAAAP///8AAAAAD////AAAAAB////gIAAAA////4GAAAAf///8fgAAAf////v8AAAP/////+AAAH//////wAAD///////AAB///////wAA///////4AAf//////+AAP///////AAP///////gAF///////wAD///////4AB///////8AB///////+AA////////gAf///////wAP///////8AL////////AH////7///wD////+///4B///v////8A////////+Af////////AH+///+f//4DWf///+///Bxj///////A4Z//////+AYP//////+AeH//////+AHH//////+ADjf/////wgABP/////4AAAH/////wAAAv/////4AAAf/////8AAAv/////8AAAH/////+AABD//////AAAB//////AAAh/////gAABB/////4AABj/////4AABX/////8AAAD/////gAAAA/////gAAAAP////wAAAAD////4AAAAAAL//wAAAAAAAH/4AAAAAAABr4AAAAAAAAA/AAAAAAAAAfAAAAAAAAAHAAAAAAAAACAAAAAAAAAAAAAAA"
+      },
+      "parkCount": 2994,
+      "downloadBytes": 1136937,
+      "installedBytes": 4864914,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/au-adelaide-1.0.0/au-adelaide-1.0.0.zip",
+      "sha256": "1c993e86c7ff7bbe8c963cde75c6fcf8ca4243e39c4e792fb2c627197644ce06"
+    },
+    {
+      "id": "au-brisbane",
+      "name": "Brisbane",
+      "groups": [
+        "Australie",
+        "Queensland"
+      ],
+      "country": "Australie",
+      "region": "Queensland",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        152.679693,
+        -27.660219,
+        153.468227,
+        -27.021544
+      ],
+      "zoneCount": 195,
+      "footprint": {
+        "cols": 96,
+        "rows": 88,
+        "cells": "AAAAAADwAAAAAAAAAAAAAAf/gAAAAAAAAAAAAA//4AAAAAAAAAAAAD//4AAAAAAAAAAAAP//wAAAAAAAAAAAAP//wAAAAAAAAAAAAf//4AAAAAAAAAAAD///8AAAAAAAAAAAD///8BAAAAAAAAAAL////DAAAAAAAAAGf/7///gAAAAAAAAH//////gAAAAAAAAH/////9gAAAAAAUAH3//f//gAAAAAAPuH7////9wAAAAAAN/H//////gAAAAAAPv3/9///+AAAAAAAO/H/+////AAAAAAAP///+////wAAAAAAD//////9/wAAAAAAP////////4AAAAAAf////8///wAAAAAA3////+///wAAAAAAb////3///wAAAAAAd////////4AAAAAAd////7///wAAAAAAf////////4AAAAAAf//f//7//wAAAAAAP////////4AAAAAAP//9///D/wAAAAAAP/////v93AAAAAAAP//////+/AAAAAAAP///////vAQAAAAAP/B/////3AAAAAAAP+AH/////AAAAAAAfEABz///7AAAAAAAvAABA///yAQAAAAAfAAAAf//7AQAAAAAeAAAAf//9gQAAAAAcAAAAf//8wAAAAAg8AAAAf//8wAAAAAx8AAAAP//gYAAAAA/+AAAAf/+AAAAAAgf+AAAAf/8AAEAAAwH+AAAAf/wAAOAAAQB0AAAAP/gAAIAAA4BYAAAAH/gAAAAAAwAAAAAAH/AAAAAABgAAAAAAH+AAAAAABgAAAAAAF+AAAAAADgAAAAAABOAAAAAADAAAAAAAAOAAAAAADAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAHAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAAAAAAAAfAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAA/AAAAAAAAAAAAAAB/AAAAAAAAAAAAAAA/AAAAAAAAAAAAAAA/AAAAAAAAAAAAAAA/gAAAAAAAAAAAAAA/gAAAAAAAAAAAAAA/gAAAAAAAAAAAAAA/gAAAAAAAAAAAAAA/gAAAAAAAAAAAAAB/wAAAAAAAAAAAAAB3wAAAAAAAAAAAAAB/wAAAAAAAAAAAAAA/wAAAAAAAAAAAAAA/4AAAAAAAAAAAAAA/4AAAAAAAAAAAAAA/4AAAAAAAAAAAAAA/wAAAAAAAAAAAAAA/8AAAAAAAAAAAAAA/8AAAAAAAAAAAAAB/8AAAAAAAAAAAAAB/8AAAAAAAAAAAAAA/+AAAAAAAAAAAAAAX+AAAAAAAAAAAAAAB+AAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAC"
+      },
+      "parkCount": 3938,
+      "downloadBytes": 1261445,
+      "installedBytes": 5391830,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/au-brisbane-1.0.0/au-brisbane-1.0.0.zip",
+      "sha256": "ffadf07085390771cdcd4ead64619da7d1d2c9f89fa0952f78c935f0acf550e2"
+    },
+    {
+      "id": "au-melbourne-centre",
+      "name": "Melbourne (centre)",
+      "groups": [
+        "Australie",
+        "Victoria"
+      ],
+      "country": "Australie",
+      "region": "Victoria",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        144.750446,
+        -37.996531,
+        145.113487,
+        -37.689425
+      ],
+      "zoneCount": 137,
+      "footprint": {
+        "cols": 90,
+        "rows": 96,
+        "cells": "AAAAAAAAAAAHAAAAAAAAAAAAAAHAAAAAAAAAAAAAAHwAAAAAAAAAAAAAP4AAAAAAAAAAAAAf4AAAAAAAAAAAAA/4AAAAAAAAAAAAA/4AAAAAAAAAAAAB/4AAAAAAAAAAAAD/4AAAAAAAAAAAAB/4AAAAAAAAAAAAB/4AAAAAAAAAAAAD/wAAAAAAAAAAAAH/8AAAAAAAAAAAAH/8AAAAAAAAAAAAP/8AAAAAAAAAAAAf/8AAAAAAAAAAAAf+AAAAAAAAAAAAAP+AAAAAAAAAAAAAf+AcAAAAAAAAAAAf+f8AAAAAAAAAAA///8AAAAAAAAAAB///8AAAAAAAAAAD///8AAAAAAAAAAB///8AAAAAAAAAAB///+AAAAAAAAAAB///+AAAAAAAAAAD///+AAAAAAAAAAD///4AAAAAAAAAAD///wAAAAAAAAAAD///4AAJAAAAAAAD///4AABgAAAAAAD///4AAawAAAAAAD///5AA4wAAAAAAD///7A4/gAAAAAAH////A//gAAAAAAP////A//oAAAAAAP////A//4AAAAAAP////gf/+AAAAAAf////gf+/+AA4AAP////g////AX8AAf////gP///gf8AAf////gf//z4/wAA/////gf//j3/wAB/////gH/////wAD/////gB/////gAP/////wA/////KAf/////wAP////GB+f////wAD////WH/f////wAA///ff///////wAAP///f////////AAH///f//+xf///AAB///f//5/////AAA///v////////AAAP//3+7/////4AAAD//0E/f////4AAAAf/3u//////4AAAAP/37//////4AAAAf/////////4AAAA//////////8AAAB//////////8AAAB//9///6f//8AAAB//////////8AAAB//////////+AAAA//////////8AAAA//v///+3f/4AAAA//v/////5/4AAAA//f////+QPwAAAA/+/////+AAAAAAA///////+AAAAAAAf/f////+AAAAAAAf//////8AAAAAAAP/f////4AAAAAAAff/////4AAAAAAA///////4AAAAAAAf//////4AAAAAAA///////8AAAAAAA///////8AAAAAAD///////8AAAAAAD///////8AAAAAAH///////8AAAAAAD///////8AAAAAAe////////AAAAAAO////////CAAAAALB///////+AAAAACB////////AAAAAAA////////AAAAAAAP///////gAAAAAAH///////wAAAAAAD/3/////wAAAAAAD//////YAAAAAAAB//////8AAAAAAAA//////8AAAAAAAAf////8AAAAAAAAAOf//4AAAAAAAAAAAAHgAAAAA"
+      },
+      "parkCount": 2990,
+      "downloadBytes": 594313,
+      "installedBytes": 2656528,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/au-melbourne-centre-1.0.0/au-melbourne-centre-1.0.0.zip",
+      "sha256": "40d17a350276e8b2ac50587d604ae5d0f1677d2046da772db9cee1c0445ecb61"
+    },
+    {
+      "id": "au-sydney-centre",
+      "name": "Sydney (centre)",
+      "groups": [
+        "Australie",
+        "Nouvelle-Galles du Sud"
+      ],
+      "country": "Australie",
+      "region": "Nouvelle-Galles du Sud",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        150.925904,
+        -34.015239,
+        151.342676,
+        -33.571762
+      ],
+      "zoneCount": 287,
+      "footprint": {
+        "cols": 75,
+        "rows": 96,
+        "cells": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAPAAAAAAAAAAAA8AAOAAAAAAAADgABwAAAAAAAAcAAeAAAAAAAABgAnwAAAAAAAAMAH/AAAAAAAADQAf4AAAAAAAD+Cf+gAAAAAAAfwq/8AAAAAAAH/Ff/gAAAAAAB/8v/4AAAAAAAP+n//AAAAAAAB//3/8AAAAAAAP/ff/AAAAAAAAP7//4AAAAAAAAP///AAAAAAAAAP//4AAAAAAAAP7//AAAAAAAAA///6AAAAAAAAP///wAAAAABAB///+AAAAAAcw////wAAAAAD/n////AAAAAAf/////6AAAAAB//////wAAAAA//////+AAAAAD//////gAAAAAf//+//+AAAAAD//vt5RgAAAAA//8+uCMAAAAAH/nz7EBwAAAAAf8/uQAeAAAAAP/3YwQiwAAAAD/+rAmECAAAAA/9yDXvwQAAAAf7h7L//EAAAA9/cf6f/4AAAAP//P7///gAAAP/hr/v//wCAAD/r1/7//+BwAAf3/////9kOAAD///////t54AD///////wOeAx/////+//v5AGP///////1/wAN/3///8f9v+AA//////gf9/wAD/////wAf//gAD/////AAfv4AA3////gAP//AAED///wAB//8AAAH/+eAAf//wAAAgcAAAH//8AAAAAAAAAf//gAAAAAAAAH//4AAAAAAAAB///wAAAAAAAAf///gAAAAAAAD///wAAAAAAAAf//+AAAAAAAAA///gAAAAAAAAP/+8AAAAAAAAB//yAAAAAAAAAP/+CAAAAAAAAA///wAAAAAAAAH//9AAAAAAAAB///4AAAAAAAA////AAAAAAAAP///4AAAAAAAD////AAAAAAAAP///8AAAAAAAB////gAAAAAAAP///+AAAAAAAB7///wAAAAAAAf///3AAAAAAAD//+84AAAAAAA///+PAAAAAAAD///x4AAAAAAAf734PgAAAAAAD+f/I8AAAAAAAPu/4HgAAAAAAB7v/geAAAAAAAD//+D4AAAAAAADf/2WAAAAAAAAK//igAAAAAAAAX/+EAAAAAAAAB//xwAAAAAAAAFv4cAAAAAAAAAF/hAAAAAAAAAAf+IAAAAAAAAACfwAAAAAAAAAAB/EAAAAAAAAAAD4gAAAAAAAAAAeA"
+      },
+      "parkCount": 4525,
+      "downloadBytes": 1078992,
+      "installedBytes": 4670853,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/au-sydney-centre-1.0.0/au-sydney-centre-1.0.0.zip",
+      "sha256": "8d17fc8a1d705a70bb60d6f1dacfb4bf338a1dfb2809fc0f1a2d035214c83bac"
+    },
+    {
       "id": "es-asturias",
       "name": "Principauté des Asturies",
       "groups": [
@@ -722,6 +842,95 @@
       "sha256": "e8d92370c90864d1e9f642f59d9aa6d000539dbd44b6002c9eb8e3276f987c28"
     },
     {
+      "id": "hk-hong-kong",
+      "name": "Hong Kong",
+      "groups": [
+        "Hong Kong"
+      ],
+      "country": "Hong Kong",
+      "region": "",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        113.830093,
+        22.153375,
+        114.441738,
+        22.561845
+      ],
+      "zoneCount": 18,
+      "footprint": {
+        "cols": 96,
+        "rows": 69,
+        "cells": "AAAAAAAAAAAAAAAAABgAAAAAAAAwAAAAAAwAAAAAAAA4AAAAAAAAAAAAAAAYAAAAAAQAAAAGAAAIAAAAAAgAAAAHQABhAAAAAAAAwAADgAAAAAAAEAAAggADgAwAAAAAHAAAA4ADwAgAAAAAPgoAAAACMAhgAAAAPx8AwAADACxgAAAAP9wA8QAeADBgAAAAf98A/AAMADjAAAAAL9/p4AAcBT7AAAAAH//94AAANP3AAAAAD///wEAAPv+BgAAAB///8MAA///hgAAAD///8cAB9//ggEAAA///4DAB///gQAAAAf//zAAD//+GwEAAAH///AAH//+PwAAAAD///EAH//8HAAAAAD7//MAB8PyHAAAAAAX//gAAAGHH4AAAAD+e+gAABgDv8AAAAD+J+AAAH4v/8AAAAH+A+uAAD5X/gAAAAB/4P+AAD7//ABgAAN/IH2AD3//8AEAAAD4ADeB4v//4RgAAAAQAAeB7///4BhAAAAAAAGh7///wDCAAAEAAACjz///wHCAAAAAAAAH3n//wPLAAAAAAAwH3///MHPwAAACgL+Qv///kmfAAAAPgP//P///wuc0AAAf8+f/9/v/8PA4AAQP7/f//v//8BzcAAAP//v/////8Lv8AAAf/////3//89v4AAAf/+////+////AAAA////////f///wAAA////////f///wAAAf///////P7//xAAAL///////P5/5+AAAB///////D4/v+AAAA//////8Ch/7/AAAAf/3///wAB/jgAAAAP/+///gAB/zAAAAAD/////spB/xgAAAAB/7///9AAvxAAAAAAtr////AIPIAAAAAA8D////UIHJAAAAAAev////8BiJAAAAAAOn////+A4DAAAAAAM3////+Z4AAAAAAAAZ//////+AAAAAAAAQf/////3CAAAAAAAQPv////xgAAAAAAAAX////8UAAAAAAAAAH////6GAAAAAAAAAB//+/0EAAAAAAAAAE//+fwGAAAAAAAAAAB//D4oAAAAAAAAAAB//jgAgADAAAAAAAAH/wAoAAEAAAAAAAAP/gAgAAAAAAAAAAADgAAAAAA"
+      },
+      "parkCount": 17112,
+      "downloadBytes": 2399321,
+      "installedBytes": 12383433,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/hk-hong-kong-1.0.0/hk-hong-kong-1.0.0.zip",
+      "sha256": "bca4194fd8623401b4749b214237937fb5bdd7283cfbdb20d142ba623c8a1742"
+    },
+    {
+      "id": "id-bali",
+      "name": "Bali",
+      "groups": [
+        "Indonésie",
+        "Bali"
+      ],
+      "country": "Indonésie",
+      "region": "Bali",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        114.431636,
+        -8.849222,
+        115.712344,
+        -8.06164
+      ],
+      "zoneCount": 716,
+      "footprint": {
+        "cols": 96,
+        "rows": 60,
+        "cells": "AAAAAAAAP4AAAAAAAAAAAAAAf+AAAAAAAAAAAAAAf/AAAAIAAAAAAAAAH/gAAA8AAAAAAAAAB/AAAD8AAAAAAAAAAZAAAH+AAAAAAAAAAQAAAf/AAAAAAAAAAQAAA/+AAAAAAAAAAbgAB/+AAAAAAAAAAfgAD/4AAAAAAAAAAfwAB/4AAAAAAAAAAf4AC/wAAAAAAAAAA/wAGfwAAAAAAAAAB/wADAgAAAAAAAAAD/wAAAAAAAAAAAAAH/8AAAAAAAAAAAAAP/+AAAAAAAAAAAAAf//AAAAAAAAAAAAAf//gAAAAAAAAAAAA///4AAAAAAAAAAAB///4AAAAAAAAAAAD////8AAAAAAAAAAP/////AAAAAAAAAAf////v4AAAAAAAAA//////4AAAAAAAAB//////4AAAAAAAAD//////98AAAAAAAH///////+AAAAAAAf////////AAAAAAA/////////AAAAAAH/////////wAAAAA//////////8AAAAD//////////+AAAAH//////////+AB/5////////////AB//////////////AD/////////////+AH/////////////+AP/////////////4Af/////////////AAf/////////////AA/////////////+AB/////////////8AD////////v/+f/4AD////////v//P/4AH///////////v/wAP///////9///v/gAP///////////v/AAf////////////8AAf////////////wAAf///8B///////gAAv///wAAf////+AAAf//+AAAP////8AAAfv/wAAAD////gAAAfnYAAAAB///+AAAA/AAAAAAA///4AAAA+AAAAAAAf//AAAAARgAAAAAAP/4AAAAAAAAAAAAAD/AAAAAAAAAAAAAAA4AAAAAA"
+      },
+      "parkCount": 2404,
+      "downloadBytes": 2353240,
+      "installedBytes": 8562043,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/id-bali-1.0.0/id-bali-1.0.0.zip",
+      "sha256": "6e91f912e912fa0172f3c414921b6967bf9c23e16205ab27fd56b8cbbf122ef8"
+    },
+    {
+      "id": "id-jakarta",
+      "name": "Jakarta",
+      "groups": [
+        "Indonésie",
+        "Java"
+      ],
+      "country": "Indonésie",
+      "region": "Java",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        106.478506,
+        -6.374458,
+        106.973975,
+        -5.648441
+      ],
+      "zoneCount": 268,
+      "footprint": {
+        "cols": 65,
+        "rows": 96,
+        "cells": "AAAAAAAABQAAAAAAADgHgAAAAAAAHwvgAAAAAAAOx/AAAAAAAAOn/AAAAAAAAf/+AAAAAAAAf/4AAAAAAAA//4AAAAAAAf//wAAAAAAB///gAAAAAAD//+AAAAAAAP//8AAAAAAAf/fwAAAAAAB///gAAAAAAD///AAAAAAAH/7/AAAAAAAf//74AAAAAA////wAAAAAB////gAAAAAH////AAAAAB/////AAAAAB/////gAAAAD/+///AAAAAH/////AAAAAf////8AAAAA//f//8AAAAP/////4AAAAf/f///gAAAB//////gAAAD//////AAAAH/7///+AAAAP//9f/8AAAAf////9oAAAA/97+//gAAAA//4D//AAAAB/0wC/6AAAAHgBABx+AAAAAQAAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      },
+      "parkCount": 1548,
+      "downloadBytes": 712491,
+      "installedBytes": 2696490,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/id-jakarta-1.0.0/id-jakarta-1.0.0.zip",
+      "sha256": "e5b218556ec7e58a9921e04d783bfe9a84c5073ed58bdb18d0241e8a2cd5f48b"
+    },
+    {
       "id": "it-verona",
       "name": "Province de Vérone",
       "groups": [
@@ -750,6 +959,306 @@
       "installedBytes": 9839551,
       "url": "https://github.com/Scylidose/sillage-zones/releases/download/it-verona-1.0.8/it-verona-1.0.8.zip",
       "sha256": "09a3f063989307e1d037b287a39402bd1486fc106a483982b4cd8b46b12a2d33"
+    },
+    {
+      "id": "jp-fukuoka",
+      "name": "Fukuoka",
+      "groups": [
+        "Japon",
+        "Kyūshū et Okinawa"
+      ],
+      "country": "Japon",
+      "region": "Kyūshū et Okinawa",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        130.032649,
+        33.424959,
+        130.494902,
+        33.874337
+      ],
+      "zoneCount": 7,
+      "footprint": {
+        "cols": 82,
+        "rows": 96,
+        "cells": "AAAAAAAAAAUAAAAAAAAAAAADwAAAAAAAAAAAB/AAAAAAAAAAAAP/AAAAAAAAAAAD/4AAAAAAAAAAAP/AAAAAAAAAAAD/4AAAAAAAAAAA//gAAAAAAAAAAf/+AAAAAAAAAAD//4AAAAAAAAAA///AAAAAAAAAAH//8AAAAAAAAAAf//wAAAAAAAAAB///AAAAAAAAAAH//4AAAAAAAAAAf//gAAAAAAAAAA//8AAAAAAAAAAB//6AAAAAAAAAAD+/+AAAAAAAAAAP//8AAAAAAAAAA///wAAAAAAAAAH///7AAAAAAAAAf///8AAAAAAAAB///34AAAAAAAAH///3CAAAAAAAB////2cAAAAAAAP/////wAAAAAAB/////+gAAAAAD//////bAAAAAAP//////8AAAAAAf3/////gAAAAAB//////+AAAAAAH///3//4AAAAAH/l/////AAAAAA/8B/3//8AAAAAD/gD////AAAAAAP4Afr338AAAAAB/mAAHX/AAAAAAD/4AABP4AAAAAAf/hgAB/gAAAAAB8AHAAH+AAAAAAHgAcAADcAAAAAAeABwAA94AAAAAB4AGAAD3wAAAAAPAAYAAHfnAAAAA+AAAAA9/8AAAAD4AAAABf/wAAAAHwAABAB//AAAAAeAAB8A//gAAAAB4AAPwE/8AAAAAGAAeHg/fQAAAAAQADwHB9uAAAAAAAAPAD5/8AAAAAAAB4ADw/gAAAAAAAHgAHB+AAAAAAEAOAAPHgAAAAAAwAQAAP8AAAAAACAAAAA/wAAAAAAAAAAAB+AAAAAAAAAAAADgAAAAAAAAAAAAOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAIAAAAAAAAAAAAA"
+      },
+      "parkCount": 3839,
+      "downloadBytes": 537831,
+      "installedBytes": 2598518,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/jp-fukuoka-1.0.0/jp-fukuoka-1.0.0.zip",
+      "sha256": "40f91bd3a66bf0a6626023cd018d426d6e316fc57f8384fdb58702d130919e2e"
+    },
+    {
+      "id": "jp-kyoto",
+      "name": "Kyoto",
+      "groups": [
+        "Japon",
+        "Kansai"
+      ],
+      "country": "Japon",
+      "region": "Kansai",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        135.559006,
+        34.874916,
+        135.878442,
+        35.321221
+      ],
+      "zoneCount": 11,
+      "footprint": {
+        "cols": 56,
+        "rows": 96,
+        "cells": "AAAAAAAAAAAAAAQAAAAAAAAYAAAAAAAAEAAAAAAAACAAAAAAAAAoAAAAAAAAOAAAAAAAAD9wAAAAAAAX+AAAAAAAH38AAAAAAB//gAABwAAd74YAAOcAH/+PIAD/wA7//+AAf/AP///gAH//D//vwAA//hz//+cAP/47///mAD/8P///+AA//Hf///AAP//3///wAAf/9///8AAD//////AAA//f///wAAP/3/f/4AAD///3/gAAA/9///8AAAH/////gAAB////vwAAAff//v0AAAP/////AAAD/////wAAA/////4AAAf////+AAAP/////gAAH/////gAAD/////4AAA//////AAAP/////8AAB//////AAAf/////wAB3/////8AA///////AAf//////wAD//////+AA///////gAH//////wAAf/////+AAD//////gAB//////8AA///////AA///////4AP//////+AD///////gW///////4P///////+D////////g/7//////4H///////+D////////w////////8H///////+A////////AH///////wB///////8Af///////AD///////gA///////8AH//////+AA///////gAH//////wAB//////8AAf//////AAf//////gAD//////4AAJ//////gAAf/////4AAD/////+AAA//////AAAP/////4AAB//////AAAP/////wAAB8D///8AAAAAf///AAAAAA///4AAAAAf///AAAAAD//5wAAAAA//+GAAAAAH7/BgAAAAAAfwAAAAAAAP8AAAAAAAD+AAAAAAAA/gAAAAAAADwAAAAAAAAcAAAAAAAAEAA"
+      },
+      "parkCount": 3067,
+      "downloadBytes": 549915,
+      "installedBytes": 2534651,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/jp-kyoto-1.0.0/jp-kyoto-1.0.0.zip",
+      "sha256": "b53eefaa43c13b8508a565cc31f3a11d1d384f72e1d0519407487f24c5908f74"
+    },
+    {
+      "id": "jp-okinawa",
+      "name": "Okinawa (île principale)",
+      "groups": [
+        "Japon",
+        "Kyūshū et Okinawa"
+      ],
+      "country": "Japon",
+      "region": "Kyūshū et Okinawa",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        127.532338,
+        26.074456,
+        128.335627,
+        26.875521
+      ],
+      "zoneCount": 26,
+      "footprint": {
+        "cols": 86,
+        "rows": 96,
+        "cells": "AAEAAAAAAAAAAAAAHwAAAAAAAAAAAAA/gAAAAAAAAAAAAP8AAAAAAAAAAAAD/gAAAAAAAAAAAA/8AAAAAAAAAAAAP/wAAAAAAAAAAAH//AAAAAAAAAAAD//4AAAAAAAAAAA3//AAAAAAAAAAAH//4CAAAAAAAAAD///AAAAAAAAAAAf/zwAAAAAAAAAAP/8YAAAAAAAAAAHz+AAAAAAAAAAAB//gAAAAAAAAAAAP/8AAAAAAAAAAAA//gAAAAAAAAAAAD/8AAAAAAAAAAAD//AAAAAAAAAAAAP/wABAAAAAAAAAD/8AAQAAAAAAAAAP/AAEAAAAAAAAAB/4AAAAAAAAAAAAH/AAAAAAAAAAAAA/wAAAAAAAAAAAAD8AEAAAAAAAAAAA/cHAAAAAAAAAAAP8DhAAAAAAAAAAD/g8YAAAAAAAAAB/+cAAAAAAAAAAAf/+AAAAAAAAAAAH//AYAAAAAAAAAD//gPAAAAAAAAAAf/wAcAAAAAAAAAP/+AGAAAAAAAAAH//gAgAAAAAAAAD//wAEAAAAAAAAA/z4ABAAAAAAAAAP/8AAAAAAAAAAAD/+AAAAAAAAAAAB//AAAAAAAAAAAAJ/wAAAAAAAAAAACGeAAAAAAAAAAAAAHwHAAAAAAAAAAAB+HwAAAAAAAAAAAP/8AAAAAAAAAAAA/9sAAAAAAAAAAAH/fgAAAAAAAAAAD/98AAAAAAAAAAAf//AAAAAAAAAAAFv/gAAAAAAAAAAAB/+gAAAAAAAAAAAD//AAAAAAAAAAAA//AAAAAAAAAAAAD/4QAAAAAAAAAAAf8OAAAAAAAAAAAB/f4AAAAAAAAAAAP//gAAAAAAAAAAD//8AAAAAAAAAAA//+AAAAAAAAAAAP//gAAAAAAAAAAf//wAAAAAAAAACf//+AAAAAAAAAB////wAAAAAAAAA////8AAAAAAAAAP/9//fwAAAAAAAX/8T///AAAAAACF/+AH/n4AAAAAAAf/rA//eAAAAAAAD//gB//wAAAAAAA/+wB//+AAAAAAAf/wAf//wAAAAAAH/+AH//8AAAAAAB/8IA///AAAAAAAQcGAD//4AAAAAAAABAAP/3AAAAAAAAAAAB//4AAAAAAAAAAAX/+AAAAAAAAAAAH//wAAAAAAAAAAA//8AAAAAAAAAAAD//gAAAAAAAAAAAf/4AAAAAAAAAAAD/+AAAAAAAAAAAAf/gAAAAAAAAAAAD/4AAAAAAAAAAAA/8AAAAAAAAAAAAH/AAAAAAAAAAAAB/wAAAAAAAAAAAAP8AAAAAAAAAAAAD+AAAAAAAAAAAAAfgAAAAAAAAAAAAHwAAAAAAAAAAAADwAAAAAAAAAAAAA4AAAAAAAAAAAAAEA"
+      },
+      "parkCount": 4872,
+      "downloadBytes": 1096591,
+      "installedBytes": 4860994,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/jp-okinawa-1.0.0/jp-okinawa-1.0.0.zip",
+      "sha256": "73a98a73df4c445a353522771c0218fc1058794d89195e2dcb2db4d81c55eef0"
+    },
+    {
+      "id": "jp-osaka",
+      "name": "Osaka",
+      "groups": [
+        "Japon",
+        "Kansai"
+      ],
+      "country": "Japon",
+      "region": "Kansai",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        135.343474,
+        34.586785,
+        135.59917,
+        34.768488
+      ],
+      "zoneCount": 24,
+      "footprint": {
+        "cols": 96,
+        "rows": 83,
+        "cells": "AAAAAAAAABgAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAD+AAAgAAAAAAAAAAH/gAAuAAAAAAAAAA//+H5+AAAAAAAAAH//+G/+AAAAAAAAAf/////+AAAAAAAAB///////AAAAAAAAP///////wAAAAAAA////////gAAAAAAG/f//////AAAAAA/6ff3/v//4AAAAD+j6v//////kAAAAD+n/v/////+IAAAAD8njf/////8AAAAAAAHl3//+//84AgAAABjn///////4AEAAAB8gH//////4ADAAAf/D8f/////4ACAAA//n/P//f/v4AEAAGf/h5v/////4AAAAHP/g///////4AAAADv/H/3/////gAAAAH//H/3////+AAAAAB//Hz/////+AAAABgf+D3/////8AAAAfwAADv/////8AAAA/wABkB/////8AAAAf4ABzP/////8AAAB/8Afzv/////8AAAA/+CPd3z////4AAAA/8EP/3//+//8AAAAfgFk///////+AAAAADn4///////8AAAAA/h+f9/////8AAAAD/i/P+/////wAAAAB/j/H/f///vwAAAAA/j/j//73//8AAAAAOB/y//////8AAAAAAcf4//////8AAAAAA/P+f/////8AAAAAAH//3/////+AAAAAAB////////+AAAAAAAP///////+AAAAAAAD//5/3r/+AAAAAAAA////3//+AAAAAADgP//f37//8AAAAAJ4D/+/w7//+AAAAAe/A//c/7//+AAAAA/fwP///u///AAAAAfv8H///v///AAAAAf//B///////wAAAAH7/x///f///4AAAAB//4f//////8AAAAAP/+P/+////4AAAAAN//H/+////+AAAAAPH/x//f//n/AAAAAH7/4f//3/jvAAAAAB9/+P////ngAAAAAAN//H/f/fHgAAAAAAF//4O///AgAAAAAAD///z+/+AgAAAAAAD///5//+AAAAAAAAH///8//gAAAAAAAAH///+f/gAAAAAAAAH///+f/gAAAAAAAAHw//7EPgAAAAAAAAAAf//zxwAAAAAAAAAAH///+YAAAAAAAAAAD////MAAAAAAAAAAB////oAAAAAAAAAAB////oAAAAAAAAAAB/H//gAAAAAAAAAAA8D//gAAAAAAAAAAAcAD/gAAAAAAAAAAAAAD/wAAAAAAAAAAAAAD/wAAAAAAAAAAAAAD/4AAAAAAAAAAAAAB/AAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAADAAA"
+      },
+      "parkCount": 2181,
+      "downloadBytes": 261100,
+      "installedBytes": 1255621,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/jp-osaka-1.0.0/jp-osaka-1.0.0.zip",
+      "sha256": "1cf9328197d63d4afb97b2592559aaf86d125af8954a5792abf3f8dca1a62e0e"
+    },
+    {
+      "id": "jp-tokyo",
+      "name": "Tokyo (23 arrondissements)",
+      "groups": [
+        "Japon",
+        "Kantō"
+      ],
+      "country": "Japon",
+      "region": "Kantō",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        139.562899,
+        35.520973,
+        139.918084,
+        35.817494
+      ],
+      "zoneCount": 23,
+      "footprint": {
+        "cols": 93,
+        "rows": 96,
+        "cells": "AAAAAAAAAAIAAAAAAAAAAAAAABgAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAYAAAAAAAAAAAAABxgAAAAAAAAAHgABfmAAAAAAAAAA+AA/8YAAAAAAAAAH7gf/AAAAAAAAAAA////4AAAAAAAAAAD///+AAAAAAAAAAAf///wAAAAAAAAAAP/9/8AAAAAAAAAAP//v/AAAAAAAAAAD///v4AAAAAAAAAA///g+AAAAAAAAAAH//7/wAAAAAAAAAB//+3gAAAAAAAAAAP+/yAAAAAAAAAAAB///v8AAAAAAAAAAf//93gAAAAAAAAAD////4AAAAAAAAAA///98A1gAAAAAAAf//9fwf8AAAAAAAP///78D/gAAAAAAD////fgr4AAAAAAA////74HfAAAAAAAP/7/+fCdwAAAAAAH/////wT6AAAAAAB/////uHHgAAAAAA/////9h4QAAAAAAf/////sOgBAAAACf/////4DkAYAAAAf//////s9gHAAAAB//////9HaA4AAAAP//////584HAAAAB///////BeA8AAAAf//////5vwPgAAAH//////+A/hMMAAA///////8L8PlwAAH///////h3+M/gAAP//////wHP/n/AAB///////mfd4/4AAP//////887qn/AAD///////338M/8AAf///////e/qn/gAD///////9n5U/8AAf///////23/n/gAD//////////+/8AAf///////79/z/gAP////////v/+fYAA///////7///z/AAD/////+7/V/+f4AAP//////3///5/8AD/////////97P78AP//////b+9/8//gD/7////b/+//v7+Af///////9//3/f4B////////7//37/AP//////7/f/9//4B//////3////n/+AL////////v/9//wD///////////P/8B///////////3+/Af/////////f9//wP///+///////f/+D//////////v5/vgf/////////9+v/4D//////////vnffAP//////////59/8D//////////2///gf/////////339/8D//////////8/3/gf//////////v+/4B/////////37/7+AP/////+//+/P//gD////////Ef1/38Af////////B9///AH////////v8//voAP///////3///9+AA///////+f///3wAD7z////9////++AAPAf////9////vwAA8D////7//////gAAAf////3////f+AAAB//+/5////39wAAAP//f/n/////AAAAA///7AP////4AAAAB/3/AA////vAAAAAO//gAH//748AAAAB//wAAf/8OAAAAAAAAAAAH//ggAAAAAAAAAAB//8AAAAAAAAAAAAP4PwAAAAAAAAAAAD+AGAAAAAAAAAAAADwAQAAAAAAAAAAAAMAAAAAA"
+      },
+      "parkCount": 8577,
+      "downloadBytes": 892773,
+      "installedBytes": 4373918,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/jp-tokyo-1.0.0/jp-tokyo-1.0.0.zip",
+      "sha256": "4a2303d76a354515bb20984c5a445697904af55597b7c5997f13c4165319f35c"
+    },
+    {
+      "id": "kr-busan",
+      "name": "Busan",
+      "groups": [
+        "Corée du Sud",
+        "Gyeongsang"
+      ],
+      "country": "Corée du Sud",
+      "region": "Gyeongsang",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        128.761325,
+        34.884384,
+        129.30771,
+        35.389224
+      ],
+      "zoneCount": 16,
+      "footprint": {
+        "cols": 85,
+        "rows": 96,
+        "cells": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAcAAAAAAAAAAAAAOAAAAAAAAAAAAACAAAAAAAAAAAAAHgAAAAAAAAAAAAHwAAAAAAAAAAAAB8AAAgAAAAAAAAA/AAAAAAAAAAAAAfgAAQAAAAAAAAAfwAAIAAAAAAAAAf4AHuQAEAAAAAAfgAAOJADAAAAAAPwBcH9gHgAAAAAD7uAD8QHAAAAAAAAAAF+YHgAAAAAAAABg/MP0AAAAAADgzAvnP4AAAAAAAv5wP/v4AAAAAAAf+83/34YAAAAAAf/fb/+YMgAAAAAB/nh//gHgAAAAAAfz6//w/4AAAAAAP59P/4f8AAAAAAP+9X/+P+AAAAAAH/fz//f+AAAAAAL/3Z////AAAAAAf/2+////AAAAAAf772f///gAAAAAf/97v///wAAAAAf/+7////4AAAAAP/3/8////oAAAAAD5/+////3+AAAAA9+/f/////gAAAAA9/v///3/wAAAAAO/3/////4AAAAAHf7///7/+AAAAAHv9/9////4AAAAD3/P//3//8AAAAD7/7//////AAAAB9/+//////gAAAAf//v/////gAAAAH//3/////wAAAAAJ/7//9//8AAAAAAf9//+//9AAAAAAAAf/////wAAAAAAAP/////4AAAAAAAH//3//+AAAAAAAD//7///AAAAAAAB//+///wAAAAAAAf/9///wAAAAAAAP/+///gAAAAAAAH/////4AAAAAAAB//v//+AAAAAAAA7/////gAAAAAAAA/////wAAAAAAAAf////4AAAAAAAAH9///+AAAAAAAAAP////AAAAAAAAAD////gAAAAAAAAAP///wAAAAAAAAAD///4AAAAAAAAAB///8AAAAAAAAAAf///mAAAAAAAAAP////AAAAAAAAAD////gAAAAAAAAB////AAAAAAAAAA/3//AAAAAAAAAAP///gAAAAAAAAAHx//wAAAAAAAAAHgf/4AAAAAAAAAHAH/8AAAAAAAAAAAD/8AAAAAAAAAAAB/+AAAAAAAAAAABw+AAAAAAAAAAAAQEA"
+      },
+      "parkCount": 1219,
+      "downloadBytes": 419067,
+      "installedBytes": 1619025,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/kr-busan-1.0.0/kr-busan-1.0.0.zip",
+      "sha256": "c0b1e3601902034e35e5da47da3f90340cd863724b0bf4b124b18aaac51dc685"
+    },
+    {
+      "id": "kr-jeju",
+      "name": "Jeju",
+      "groups": [
+        "Corée du Sud",
+        "Jeju"
+      ],
+      "country": "Corée du Sud",
+      "region": "Jeju",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        126.143451,
+        33.112512,
+        126.972662,
+        34.013241
+      ],
+      "zoneCount": 42,
+      "footprint": {
+        "cols": 74,
+        "rows": 96,
+        "cells": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABgAAAAAAAAAAA4AAAAAAAAAAAfAAAAAAAAAAAP4ABgCAAAAAAD//G/AgAAAAAH/////+AAAAAD//////wAAAAB//////+AAAAA////////wAAAP////////AAAD////////4AAA/////////cAAP/////////wAD/////////+AA//////////gAP/////////8AB//////////AAP/////////4AA/////////+AAP/////////wAB/////////+AAH/////////wAE///////+/8AAH/////////gAB/////////4AAP/////////AAB/////////gAAH////////4AAB////////+gAAB////////gAAAH///////wAAAAF//////8MAAAAP//////nAAAAA//////hgAAAAAf////4IAAAAAAP///gAAAAAAAAP//wAAAAAAAADf/4AAAAAAAAAAL2AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAABAAAAAAAAAAAA4AAAAAAAAAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAA"
+      },
+      "parkCount": 995,
+      "downloadBytes": 691366,
+      "installedBytes": 2560456,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/kr-jeju-1.0.0/kr-jeju-1.0.0.zip",
+      "sha256": "7d8c680251fb8d6c843c675238ec620c5583c5e720a399e376ac225b55b313bc"
+    },
+    {
+      "id": "kr-seoul",
+      "name": "Séoul",
+      "groups": [
+        "Corée du Sud",
+        "Séoul et Gyeonggi"
+      ],
+      "country": "Corée du Sud",
+      "region": "Séoul et Gyeonggi",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        126.764433,
+        37.428542,
+        127.18377,
+        37.701479
+      ],
+      "zoneCount": 25,
+      "footprint": {
+        "cols": 96,
+        "rows": 79,
+        "cells": "AAAAAAAAAAB4AAAAAAAAAAAAAAD8AAAAAAAAAcCAAAD+AAAAAAAAAeD4AAP8AAAAAAAAAfH8AAH/gAAAAAAAA/v+AAP/wAAAAAAAA///gAP/wAAAAAAAA///wAP/4AAAAAAAD///4PP/+AAAAAAAB///8fP//AAAAAAAH///+fv//8AAAAAAH/////////AAAAAAP////////zAAAADgP/////////8AAA/gf/////////8AAAfwf/v///////8AAA/4f/////////8AAAf8P//////////AAA/+///////////AAB/////////////gAAf/+///////v//gAAf/e/////////+AAAf///////////wAAAf////8B/////wAAAP////4A//7//4AAAP////J8f/7//4AAAP///+H+P/8H/4AAAP///8f/H/wB/8AAAD///4f/j/hw/8AAAP//7wf/58P4f+AAAf///A//4wf8f+AAQf/9wL//8D/+f/AAR///gj//+f+/P/AA///7n////f//n/gH///+P///////n//f///4f/////X/n//f///g//////3/z/+P///B////////T//H//+D///////+B//H//8P///////+A/+D//4f///3//+/AD+D//g//////7//AA+B//D////////+AAcAf8Af///////+AAEAfwAP////////AAAAPgAP////////gAAAPAAN////////gAAAOAAEf///////wAAAMAAAf///////4AAAIAAAf///////wAAAAAAAf/////9/4AAAAAAAf///////4AAAAAAAf///////4AAAAAAAf///////4AAAAAAAP///////4AAAAAAAP///////wAAAAAAAH////+//AAAAAAAAH///////AAAAAAAAH/5/////gAAAAAAAH/4f////wAAAAAAAH/4H////wAAAAAAAD/4H/vf/gAAAAAAAD/4P////gAAAAAAAAfwP///4AAAAAAAAAHwP///4AAAAAAAAADgf///4AAAAAAAAABAP///4AAAAAAAAAAAH///4AAAAAAAAAAAD/+/8AAAAAAAAAAAB///8AAAAAAAAAAAB///8AAAAAAAAAAAD///8AAAAAAAAAAAD///4AAAAAAAAAAAB///4AAAAAAAAAAAAP//8AAAAAAAAAAAAP+f4AAAAAAAAAAAAPsPgAAAAAAAAAAAAPgAAAAAAAAAAAAAAHgAAAAA"
+      },
+      "parkCount": 3798,
+      "downloadBytes": 513087,
+      "installedBytes": 2382728,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/kr-seoul-1.0.0/kr-seoul-1.0.0.zip",
+      "sha256": "1cd9524ba2d13850685f91fa507208b7549fbad396c65573c28fea83677ba6fa"
+    },
+    {
+      "id": "my-kuala-lumpur",
+      "name": "Kuala Lumpur (vallée de Klang)",
+      "groups": [
+        "Malaisie",
+        "Kuala Lumpur et Selangor"
+      ],
+      "country": "Malaisie",
+      "region": "Kuala Lumpur et Selangor",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        101.427733,
+        2.949618,
+        101.853693,
+        3.402251
+      ],
+      "zoneCount": 6,
+      "footprint": {
+        "cols": 90,
+        "rows": 96,
+        "cells": "AAAIAAAAAAAAAAAAAAeAAAAAAAAAAAAAAfoAAAAAAAAAAAAA/8AAAAAAAAAAAAA/8AAAAAAAAAAAAB//AAAAAAAAAAAAB/75h8AAAAAAAAAD//7////AAAAAAAH/3/f///gAAAAAAH///////wAAAAAAP///v7//wAAAAAAP//////3gAAAAAAf/v/////gAAAAAAf//f////wAAAAAA//v/////4AAAAAB/f3/////oAAAAAB////////8AAAAAF/f//////cAAAAAH/7//////cAAAAAD+/////+/8AAAAADf///7///sAAAAAD////////8AAAAAB//9//////wAAAAD/////////wAAAAHf/3//////wAAAAH/f///3///wAAAAD/////////wAAAAD//7/f//+/wAAAAD//////3//wAAAAHv///v////4AAAH//////////8AAAH/7////////+AAAH/f//+//////AAAH/+//v//9/f/gAAB///f///////wAAB//v////////4AAA///////////8AAA/////////9/8AAA///////////+AAB///+//9/////AAA////////////gAA///////////fwAAf//////////74AAP/v////////74AAH///////////4AAP/////////f/4AAf/////////3/wAA9P//////3///wAD/f//////8///gAH////z///////gAf/v///////7//gAAOP//////////wAAAP////////9/wAAAP//////////4AAAP//////////4AAAP/////3////4AAAP/////3////4AAAP/////8////8AAAP/3//99+///8AAAP//////////8AAAP//////////+AAAP//////+/1//AAAP////////y//AAAP3///z///8//gAAP////////+//gAAP///////+///gAAP////////+//4AAOv/3////////8AAPv//////////+Af///////P/////Af//////+P/////Af///////v////6Af/9/////v////gAf////////////AP3/3/////////+Af////////////8Af//v/////////4AP////f///////wAP////////////wAH///+/4H/////gAH7///8AD/////gADv///8ABC////AAD/9//8AAAf//4AAD///8EAAAP//4AAD//xgAAAAP//4AAD/8AAAAAAD//4AAH/4AAAAAAD//4AAH/4AAAAAAD//gAAH/wAAAAAAB/+AAAH+AAAAAAAA/wAAAE+AAAAAAAA/AAAAH+AAAAAAAA8AAAAH8AAAAAAAAYAAAAH4AAAAAAAAAAAAAH4AAAAAAAAAAAAAAgAAAAAAAAAAAAA"
+      },
+      "parkCount": 1973,
+      "downloadBytes": 645168,
+      "installedBytes": 2476222,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/my-kuala-lumpur-1.0.0/my-kuala-lumpur-1.0.0.zip",
+      "sha256": "031d6fd7685718ecd5fc6ac564022f86fec1c2bb6662cfff975ad21accd2ecb9"
+    },
+    {
+      "id": "my-melaka",
+      "name": "Malacca",
+      "groups": [
+        "Malaisie",
+        "Malacca"
+      ],
+      "country": "Malaisie",
+      "region": "Malacca",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        101.847696,
+        2.046985,
+        102.594383,
+        2.499048
+      ],
+      "zoneCount": 3,
+      "footprint": {
+        "cols": 96,
+        "rows": 58,
+        "cells": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAMAAAAAAAAAAAAYAD8AAAAAAAAAAAAAAP/AAAAAAAAAAAAAAf/8AAAAAAAAAAAAf//+AAAAAAAAAAAB///+AAAAAAAAAAAD///8AAAAAAAAAAA////8AAAAAAAAAAB////gAAAAAAAAAAP///+AAAAAAAAAAz////4AAAAAAAAAB/////4AAAAAAAAAT/////wAAAAAAAAAf/////4AAAAAAAAAP/////8AAAAAAAAH//////+AAAAAAAAH//////+AAAAAAAAP//////+AAAAAAAAf/3////+AAAAAAAAf//////+AAAAAAAA///////+AAAAAAAB///f////AAAAAAAP////////AAAAAAAf////////AAAAAAA/////////AAAAAAB/////////gAAAAAB///9/////gAAAAAB/////v///gAAAAAD/////+///wAAAAAD////////7wAAAAAH/////////gAAAAAf////8////gAAAAA/////7f///wAAAAD//////f///4AAAB//////7v///8AAAC///////f///+AAAD///////////+AAAB////////////AAAAf///////////8gAAH////////////AAAD///////////8AAABP//////////AAAABP/////////4AAAAAD//////h/+AAAAAAD////////wAAAAAACD//////8AAAAAAAAAH/4H//4AAAAAAAAAH/AB//wAAAAAAAAAD+AAf+AAAAAAAAAABwAABwAAAAAAAAAAAgAAAAAAAA"
+      },
+      "parkCount": 262,
+      "downloadBytes": 244503,
+      "installedBytes": 911907,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/my-melaka-1.0.0/my-melaka-1.0.0.zip",
+      "sha256": "80b80ea18c12cd723630912e723247e2f9bbc1130e1a894938d2a614ab518e37"
     },
     {
       "id": "on-toronto",
@@ -1122,6 +1631,185 @@
       "installedBytes": 1725397,
       "url": "https://github.com/Scylidose/sillage-zones/releases/download/qc-vaudreuil-soulanges-1.2.6/qc-vaudreuil-soulanges-1.2.6.zip",
       "sha256": "b76fe82fffdd744893bb8c0d76838d3d2d40b541648e66642783c42a5cc1e8e2"
+    },
+    {
+      "id": "sg-singapore",
+      "name": "Singapour",
+      "groups": [
+        "Singapour"
+      ],
+      "country": "Singapour",
+      "region": "",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        103.605667,
+        1.158682,
+        104.088491,
+        1.471564
+      ],
+      "zoneCount": 55,
+      "footprint": {
+        "cols": 96,
+        "rows": 62,
+        "cells": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAeIAAAAAAAAAAAAPw+QAAAAAAAAAAwACAAAAAAAAAAAAP8AAAAAAgAAAAAAAoAAAAAABQAAAAAAA4AAAA8AAAAAAAAAAv4IAH4AAQAAAAAAA/48AGQAAAAAAAAAAwA+AAAAOAAAAAAAAfh+AAAAfAAAAAAAAfx8gAAA9AAAAAAAAQD84ABDuAAAAAAAAfj57ABgsAAAAAAAA/j/3gBn5oAAAAAAAfj//4Y//8AAAAAAAfg8/w///+AAAAAAAP4e/Bn//tAAAAAAAH4GfAP/vDwAAAAAAHwgIAf/T94AAAAAAHjoADf//7/AAAAAAHn/3f//+9/4AAAAAHL/z5///9//AAAAADX//z//////8E4AAH///T///////+6gAH/////////////gAD+//////7v///+8AB///P///7//3v+8AA5/7////////f+4CB//+f//b//5///QAAv/////3//////AAAP////////7//9gEAP////P/f/////wAAD////H///////BAAPv///xv/////8HgAEf///8////f/wPwAAP/v/v//+/v/gf4ABf//////+/w/g/8AB//v//////gfBv8ABz+v+/////AAD7/ABn+v/H9//6AADv/ABn///zw//6KgAf/AAv3f/Dxf/8P+A/+AAf7f///v7gFeH3+AAf/n///n9i9kP78AAP/3///34DwAH/4AAL/z///5gAAAHHgAAB/z///4AAAAD+AAAAf8f/30AAAAA4AAAAPwP//wAAAAAAAAAAHgH//AAAAAAAAAAAAAB//gAAAAAAAAAAAAA//AAAAAAAAAAAAAAPoAAAAAAAAAAAAAAHgAAAAAAAA"
+      },
+      "parkCount": 1973,
+      "downloadBytes": 894528,
+      "installedBytes": 3312911,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/sg-singapore-1.0.0/sg-singapore-1.0.0.zip",
+      "sha256": "b3b0847bc04eca358f2e8731f9afba014b094c09e45249bc0c125bd81e7e7d64"
+    },
+    {
+      "id": "tw-nouveau-taipei",
+      "name": "Nouveau Taipei",
+      "groups": [
+        "Taïwan",
+        "Grand Taipei"
+      ],
+      "country": "Taïwan",
+      "region": "Grand Taipei",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        121.282634,
+        24.673165,
+        122.00708,
+        25.299671
+      ],
+      "zoneCount": 30,
+      "footprint": {
+        "cols": 96,
+        "rows": 92,
+        "cells": "AAAAMAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAf8AAAAAAAAAAAAAAf8AAAAAAAAAAAAAB/8AAAAAAAAAAAAAD//IAAAAAAAAAAAAH//4AAAAAAAAAAAAH//+AAAAAAAAAAAAP//+AAAAAAAAAAAAP//+AAAAAAAAAAAAP//+AAAAAAAAAAAAf//+AAAAAAAAAAAAf//+AAAAAAAAAAAAf//+AAAAAAAAAAAAP///AAAAAAAAAAAAH//+AAAAAAAAAAAAD//+AAAAAAAAAAAAH///gAAAAAAAAAAAP///4AAAAAAAAAAAP///8AAAAAAAAAAAP////wAAAAAAAAAAf/////AAAAAAAAAA//////AAAAAAAAAB//////gAAAAAAADx//////wAAAAAAAf///////8AAAAAAAD///////+QAAAAAAH////////8AAAAAAP///+////+AAAAAAH/////////gAAAAAP/////////AAAAAAP///9/////AAAAAAf////+3///gAAAAB+////e3///4AAAAA/////6n////gAAAB////793////wAAAA//////m////4AAAAP/////5n///4AAAB//////5////4AAAB////////9//wAAAA///////////wAAAA+///7//////wAAAA////7+f//v/9gAAA//f//gH/////8AAA/////A//////+AAAAf///A///////wAAAf//8A////////wAAH//4A////////4AAD1/4A/////////AAH/9wA/////////AAD/4wA////////+AAD/4AACH/////4YAAH94AAA//////wAAAD/YAAD//////wAAAH/yAAH//////wAAAD/9AAP///3//wAAAP/+AAH/+L///gAAAf7+AAP/8B///wAAH///AAH/AB///gAAP//+AAH+AD///AAAf//+AAD6AH///AAA///8AAHwAH///AAP///wAAHgAH///AAP//+AAAfgAF7f/gA+//+AAA/AAH///gAf//+AAA/AAAP//AAIf//AAAfAAAG8AgAAD/9AAAcAAAGAAAAAA/9gAA8AAAAAAAAABv9wAB/gAAAAAAAAAH54AB/4AAAAAAAAAFz8AB/+AAAAAAAAAJn+AH//gAAAAAAAAAP/wD//wAAAAAAAAA//wD//gAAAAAAAAB//8D//AAAAAAAAAA//+D//AAAAAAAAAA///f//AAAAAAAAAAf//f/5AAAAAAAAAAP////gAAAAAAAAAAH////AAAAAAAAAAAH////gAAAAAAAAAAD///+AAAAAAAAAAAD///+AAAAAAAAAAAD///+AAAAAAAAAAAAf//+AAAAAAAAAAAAP//8AAAAAAAAAAAAP//8AAAAAAAAAAAAD//4AAAAAAAAAAAAA//gAAAAAAAAAAAAAH/AAAAAAAAAAAAAAEMAAAAAAAAA"
+      },
+      "parkCount": 2833,
+      "downloadBytes": 1174570,
+      "installedBytes": 4752988,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/tw-nouveau-taipei-1.0.0/tw-nouveau-taipei-1.0.0.zip",
+      "sha256": "c5231c2b0174a6401c70e7527e794496bc46bcca9690d7c10bff63d07ee43247"
+    },
+    {
+      "id": "tw-taipei-ville",
+      "name": "Taipei",
+      "groups": [
+        "Taïwan",
+        "Grand Taipei"
+      ],
+      "country": "Taïwan",
+      "region": "Grand Taipei",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        121.457144,
+        24.960516,
+        121.665942,
+        25.210265
+      ],
+      "zoneCount": 13,
+      "footprint": {
+        "cols": 73,
+        "rows": 96,
+        "cells": "AAAAAAAA4AAAAAAAAAFD/AAAAAAAAAP//+AAAAAAAAP///AAAAAAAAH//+AAAAAAAAH//4AAAAAAAAD//wAAAAAAAABf/4AAAAAAAAA//8AAAAAAAADf/+AAAAAAAAB///gAAAAAAAH///wAAAAAAAL///wAAAAAAAH///wAAAAAAAD///8AAAAAAAB///+AAAAAAAAf//+AAAAAAAAP///AAAAAAAAP///AAAAAAAAP///wAAAAAOAP///4AAAAAPgP////AAAAAH4P////g4AAAD+f/////+AAAB////////v/AA//////////wAf////////wYAf////////gAAP////////AAAH///////+AAAD///////8AAAAf//////8AAAAB//////8AAAAAf/////2AAAAAH//////AAAAAD///+//wAAAAB////7/4AAAAAf/////+AAAAAP//+//+AAAAAH///f/+AAAAAD///v//AAAAAB//////wAAAAA//////4AAAAAf//X//8AAAAAP4B////AAAAAHf/////gAAAAHfv//fv4AAAAD//////+AAAAD///////AAAAD3//////AAAAD7//////gAAAD7//////wAAADF//////4AAAD/3/////wAAAH///////wAAAf///////gAAB///////+AAAAj//////8AAAAee/////+AAAAX5//////AAAAP///////gAAAH///////4AAAD///////8AAAA////////AAAAf///////wAAAP///////4AAAD///////8AAAB///////+AAAAf//////8AAAAH//////8AAAAB//////+AAAAAf/////+AAAAAH//////AAAAAA//////AAAAAAf/////gAAAAAH/////wAAAAAD/////4AAAAAA/////8AAAAAAP////4AAAAAAD////gAAAAAAA2///wAAAAAAAQf//8AAAAAAAAH///AAAAAAAAD///gAAAAAAAB///gAAAAAAAAf//wAAAAAAAAB//8AAAAAAAAAH/+AAAAAAAAAD//AAAAAAAAAB//gAAAAAAAAAf8AAAAAAAAAAD8AAAAAAAAAAB8AAAAAAAAAAA+AAAAAAAAAAAOAAAAAAAAAAADAAAAAA"
+      },
+      "parkCount": 1790,
+      "downloadBytes": 500111,
+      "installedBytes": 2065292,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/tw-taipei-ville-1.0.0/tw-taipei-ville-1.0.0.zip",
+      "sha256": "9168682363cdc3f7613e6095c716b665deb58fd0385830d270a702c4522ee3fc"
+    },
+    {
+      "id": "vn-ha-giang",
+      "name": "Hà Giang (Tuyên Quang)",
+      "groups": [
+        "Viêt Nam",
+        "Nord"
+      ],
+      "country": "Viêt Nam",
+      "region": "Nord",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        104.334342,
+        22.16556,
+        105.574107,
+        23.392667
+      ],
+      "zoneCount": 73,
+      "footprint": {
+        "cols": 89,
+        "rows": 96,
+        "cells": "AAAAA0AAAAAAAAAAAAAB/AAAAAAAAAAAAAP+QAAAAAAAAAAAAf/wAAAAAAAAAAAA//gAAAAAAAAAAAB//AAAAAAAAAAGAD//AAAAAAAAAAOAP/8AAAAAAAAAAeH//wCAAAAAAAAAc///wHAAAAAAAAAf///wOAAAAAAAAAf///A8AAAAAAAAB///8P8AAAAAAAAD///5/wAAAAAAAAH/////gAAAAAAAA//////4AAAAAAAA////f/gAAAAAAAH//////AAAAAAAAf//////AAAAAAAD///////AAAAAAAf//////+AAAAAAA///////4AAAAAAD///////8AAAAAAD///////4AAAAAAD///////wAAAAAAP///////gAAAAAA////////AAAAAAB/////f//AAAAAAP///////+AAAAAAf///////8AAAAAA////////wAAAAAA////////gAAAAAAf///////gAAAAAA////////AAAAAAB///////+AAgAAAH///////+AHA/AA////////+AOH/AB////////4Af/8AH////////wH//4AP////////A///wH/////////P///gT/////////////gh/////////9//+AD////////////4AD////////////wAB////////////gAA///////////8AAA///////////4AAA///////////AAAA//////////4AAAA/////3////gAAAB85P//////8AAAAB6Af//////gAAAAAwB//////+AAAAAAAA//////wAAAAAAAA//////AAAAAAAAB//////wAAAAAAAB//////gAAAAAAAA//////AAAAAAAAAf/////gAAAAAAAAf/////wAAAAAAAAf/////gAAAAAAAA//////AAAAAAAAB/////+AAAAAAAAP//////AAAAAAAAf//////wAAAAAAA///////+AAAAAAD///////8AAAAAAH///////8AAAAAAP///////4AAAAAAf///////4AAAAAA////////wAAAAAD////////gAAAAAH////////gAAAAAD////////wAAAAAA////////gAAAAAB////////AAAAAAD3///////AAAAAADP//////8AAAAAAAP//////4AAAAAAAf/////+AAAAAAAAH////+wAAAAAAAAD/////gAAAAAAAAH/////AAAAAAAAAH////8AAAAAAAAADH///wAAAAAAAAAAHn//gAAAAAAAAAAEP/+AAAAAAAAAAAAP/sAAAAAAAAAAAAf+AAAAAAAAAAAAA/wAAAAAAAAAAAAB/gAAAAAAAAAAAAA+AAAAAAAAAAAAAA0AAAAAAAAAAAAABwAAAAAAAAAAAAABAAA"
+      },
+      "parkCount": 209,
+      "downloadBytes": 910728,
+      "installedBytes": 3961946,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/vn-ha-giang-1.0.0/vn-ha-giang-1.0.0.zip",
+      "sha256": "68d7229d7360d312e8179c9817af61b0ccee8902cfd4837f89061ea42948b3fe"
+    },
+    {
+      "id": "vn-hanoi",
+      "name": "Hanoï",
+      "groups": [
+        "Viêt Nam",
+        "Nord"
+      ],
+      "country": "Viêt Nam",
+      "region": "Nord",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        105.290437,
+        20.564515,
+        106.020041,
+        21.385414
+      ],
+      "zoneCount": 126,
+      "footprint": {
+        "cols": 80,
+        "rows": 96,
+        "cells": "AAAAAAAADgAAAAAAAAAAAA8AAAAAAAAAAAAfAAAAAAAAAAAAPwAAAAAAAAAAB/+AAAAAAAAAAAf/gAAAAAAAAAB//4AAAAAAAAAAX/+AAAAAAAAAAB//wAAAAAAAAAAf/+OAAAAAAAAAH//nwIAAAAAAAB//38DAAAAAAAA////w4AAAAAAAf////PAAAAAAABf////4AAAAAAAX////+AAAAAAAN////8AAAAAAAG/////AAAAAAABf////wAAAAAAAc////8AAAAAAAF/////AAAAAAAC/////wAAAAAAA/////8AAAAAAAX/////AAAAAAAH/////wAAAAAAB/////AAAAAAAAb////gAAAAAAAP7///4AAAAAAQF7f//8AAAAAADBb////AAAAAAAIP////wAAAAAADL///78AAAAAAAb/////AAAAAAAP/////8AAAAAAD//////gAAAAAB//////wAAAAAA//////4AAAAAAf/////8AAAAAAD/////8AAAAAAB///v//AAAAAAAP/////4AAAAAAA//////AAAAAA/v////+AAAAAA//////9cAAAAAf//////qAAAAA///////DgAAAAf//////q0AAAAP///////eFAAAH////////vwAAD/3//////78AAA//7/////5/gAB//9/////9t/A+f/9/////2//w/3f/9////7v/8f//v///f3/t/9n//5///f//9/nd//+P/////j+/ff//z/////539/n//l///v/e7//g//8////////vAP//t/////+PvwB////+///8P/gAf//////+Av/wAH//+////f//8AA///////v/9+AAf/3////n/v/AAP9v/3/8b/3+4AD8H///+If9//ABv7t/j/P/5//gA96/8Aj3//3f4AP//4AAD3///+AB3/+AAE/////gAf/vAAAf////4AD3/4AAH////8AAP9+AAD////+AAB99gAAP///74AAPzYAAA9///8AAB/kAAAeD//+AAAf9AAAEA///4AAH/AAAAAP///gAB9wAAAADv//wAAKcAAAAA/9+8AAH+AAAAAP/f+AAA/gAAAAB/7/gAAHgAAAAAf//4AAAAAAAAADf/+AAAAAAAAAAf/+gAAAAAAAAAB//AAAAAAAAAAAf/4AAAAAAAAAAH/gAAAAAAAAAAB7wAAAAAAAAAAAP8AAAAAAAAAAAD/AAAAAAAAAAAA/wAAAAAAAAAAAH8AAAAAAAAAAAAwAAA"
+      },
+      "parkCount": 2840,
+      "downloadBytes": 1814903,
+      "installedBytes": 7010088,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/vn-hanoi-1.0.0/vn-hanoi-1.0.0.zip",
+      "sha256": "87e91f1146b15d021bb623c0d686315c2e727e4558bc50417425343438395c9f"
+    },
+    {
+      "id": "vn-ho-chi-minh-ville",
+      "name": "Hô Chi Minh-Ville",
+      "groups": [
+        "Viêt Nam",
+        "Sud"
+      ],
+      "country": "Viêt Nam",
+      "region": "Sud",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        106.356826,
+        10.35818,
+        107.02484,
+        11.159504
+      ],
+      "zoneCount": 101,
+      "footprint": {
+        "cols": 79,
+        "rows": 96,
+        "cells": "AAAAAAAAAAD4AAAAAAAAAAAH/EAAAAAAAAAAH/4AAAAAAAAAAB/8AAAAAAAAAAA/+AAAAAAAAAAY//AAAAAAAAAAed3gAAAAAAAAAff/AAAAAAAAAAfuHAAAAAAAAAAv36AAAAAAAAAA75/AAAAAAAAAAf89gAAAAAAAAAfX7wAAAAAAAAAfv/5gAAAAAAAAP//QYAAAAAAAAHr7XsAAAAAAAAH9z92gAAAAAAAD//v6AAAAAAAAB/7f6wAAAAAAAA+bxd/AAAAAAAAf/3h8QAAAAAAAL/nt28AAAAAAAF/3//UAAAAAAAD/37+EAAAAAAADv3v9OAAAAAAABm/7r3AAAAAAABB9/174AAAAAAD+73/48AAAAAAB/f7PAcAAAAAAA/L+/AOAAAAAAANr/+AAAAAAAAAHu8fAAAAAAAAABz5/AAAAAAAAAB7wXAAAAAAAAABw4BAAAAAADMAPW4AAAAAAAB/AP+YAAAAAAAA/gPsQAAAAAAAAf4f/wAAAAAAAA/9//gAAAAAAAAf/+3wAAAAAAAAf9/fYAAAAAAAAP/+/sAAAAAAAAX///WAAAAAAAA//+/3AAAAAAAA////vwAAAAAAA///v/4AAAAAAA/////7gAAAAAAP////X8QAAAAAD/f//a/AAAAAAA/3///+xQAAAAAP//////4AAAAAD/////70AAAAAB/9//f//gAAAAA////9//wAAAAAf///m/7wAAAAAH///vf/wAAAAAD/////9gAAAAAB//////wAAAAAA//////4AAAAAAP///f/8AAAAAAH//+Wb8AAAAAAD//+PMOAAAAAAB///GEDAAAAAAAf//wAAgAAAAAAf//4AAAAAAAAA//u4AAAAAAAAB///kAAAAAAAAD///gAAAAAAAAH///wAAAAAAAAH///4AAAAAAAAP///8AAAAAAAAP///sAAAAAAAGP////AAAAAAAH////8AAAAAAAH////8AAAAAAAB////6AAAAAAAAB////AAAAAAAAA///eAAAAAAAAAf//+AAAAAAAAAH///AAAAAAAAAB///QAAAAAAAAA//5AAAAAAAAAAf/wAAAAAAAAAAP/wAAAAAAAAAAH/4AAAAAAAAAAD/8AAAAAAAAAAB//AAAAAAAAAAAf+AAAAAAAAAAAP+gAAAAAAAAAAD/wAAAAAAAAAAB/wAAAAAAAAAAAfwAAAAAAAAAAAH4AAAAAAAAAAACAAAAAAAAAAAADAAAAAAAAAAA"
+      },
+      "parkCount": 1053,
+      "downloadBytes": 1975698,
+      "installedBytes": 6664322,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/vn-ho-chi-minh-ville-1.0.0/vn-ho-chi-minh-ville-1.0.0.zip",
+      "sha256": "16f288304e54b42b6d9c6f07c5d931111dca32aee34bc7d4c12eadb15ec68b6b"
     }
   ]
 }
