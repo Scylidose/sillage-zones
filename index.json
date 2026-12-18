@@ -2,6 +2,35 @@
   "formatVersion": 1,
   "packs": [
     {
+      "id": "ad-andorre",
+      "name": "Andorre",
+      "groups": [
+        "Andorre"
+      ],
+      "country": "Andorre",
+      "region": "",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        1.4078,
+        42.428824,
+        1.786647,
+        42.655896
+      ],
+      "zoneCount": 7,
+      "footprint": {
+        "cols": 96,
+        "rows": 78,
+        "cells": "AAAAcAAAAAAAAAAAAAAf//gAAAAAAAAAAA////gAAAAAAAAAAD////gAAAAAAAAAAH////wAAAAAAAAAAD////4AAAAAAAAAAD/f//wAAAAAAAAAAH////wQAAAAAAAAAH////wwAAAAAAAAAH////x4AAAAAAAAAD/////4AAAAAAAAAH/////8AAAAAAAAAP/////+NYAAAAAAAP////////YAAAAAAP/7//////8AAAAAAP///////f+AAAAAAP////////8AAAAAAf/3//////+AAAAAH/////////+AAAAA//////////8AAAAAf/////////8AAAAAP/////////+AcAAAAf///////9/h/AAAAD//v/////77/AAAAB////////7//gAAAA///////////wAAAAP//////////4AAAAH//////////4AAAAH//////////4AAAAH//////////4AAAAP//////////wAAAAP//////////8AAAAf//////////4AAAA///////////8AAAA///////////8AAAB///////////+AAAB///////////+AAMB///////////+AAPj///////////+AAH////////////+AAH////////////+AAH///////////f+AAD/////////////AAD/////////////AAB/////////////gAA/////////////wAAP////////////4AAH/////////////4AH/////////////8AP//////////////A//////////////+B//////////////+B/////////////+GB/////////////4ABv//////////3/gAAf///////////4AAAP///////////4AAAP///////////4AAAH///////////4AAAD/////+/////4AAAAf//////////8AAAAD//////////8AAAAB//////////GAAAAA////////f/+AAAAB/////////8AAAAAB/////9/9/4AAAAAD///////4PQAAAAAD///////wAAAAAAAD/////AGAAAAAAAAH/////AAAAAAAAAAD////4AAAAAAAAAAD////wAAAAAAAAAAB////gAAAAAAAAAAA////gAAAAAAAAAAAuP//gAAAAAAAAAAA+B/+AAAAAAAAAAAAcAH8AAAAAAAAAAAAAABgAAAAAAAAA"
+      },
+      "parkCount": 981,
+      "downloadBytes": 243563,
+      "installedBytes": 1014723,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/ad-andorre-1.0.0/ad-andorre-1.0.0.zip",
+      "sha256": "afa5bb25079acf47c8e95a0dd2382d5069d2e0125a30b326d93ca5cffebcbaef"
+    },
+    {
       "id": "au-adelaide",
       "name": "Adélaïde",
       "groups": [
@@ -1261,6 +1290,37 @@
       "sha256": "80b80ea18c12cd723630912e723247e2f9bbc1130e1a894938d2a614ab518e37"
     },
     {
+      "id": "on-ottawa",
+      "name": "Ottawa",
+      "groups": [
+        "Canada",
+        "Ontario",
+        "Ottawa"
+      ],
+      "country": "Canada",
+      "region": "Ontario",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        -76.355586,
+        44.962493,
+        -75.246578,
+        45.530988
+      ],
+      "zoneCount": 25,
+      "footprint": {
+        "cols": 96,
+        "rows": 70,
+        "cells": "AAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAf4AAAAAAAAAAAAAA/4AAAAAAAAAAAAAA/8AAAAAAAAAAAAAB//AAAAAAAAAAAAAD//gAAAAAAAAAAAAH//wAAAAAAAAAAAAP9/4AAAAAAAAAAAAf//8AAAAAAAAAAAAf/7+AAAAAAAAAAAA3d//gAAAAAAAAAAB////wAAAAAAAAAAA7///wAAAAAAAAAAB////wgAAAAAAAAAD////5wAAAAAAAAAH/////8AAAAAAAAAH////7/AAAAAAAAAP////7/gAAAAAAAAf////3/4AAAAAAAA+//////+AAAAAAAB////3///gAAAAAAD////7///4AAAAAAH/////3//+AAAAAAH/////////AAAAAAP//7//////wAAAAAf/9///1///4AAAAA//////////wAAAAB///9//////wAAAAD//////f3//gAAAAH///+//////gAAAAH////3/////AAAAAP///////3//AAAAAf/////3////AAAAA//////3///+AAAAB/////3X///+AAAAD//////////8AAAAH//////////8AAAAH//////////8AAAAP//+///////4AAAAf//////////4AAAB///v///////4AAAB/////////f/4AAAD////////////AAAH////////////4AAP///9////////+AAf//+//////////wA//////x///////8B///7/+g/7//////D///3/4Af///////H/////4AP//////+P/+///0AH//////+f/////4AH3/////8P/////wAD//////8f////3gAAf/////8P/////AAAP/////4H/////AAAH/////4A////+AAAB////f4A////+AAAH/////wAd///8AAAD/////wAx//74AAAAf////gAA///wAAAABf///gAB//vgAAAAAH///gAB//kAAAAAAD///AAB//AAAAAAAAP//AAB//AAAAAAAAD//AAB/yAAAAAAAAB/+AAAAAAAAAAAAAAH+AAAAAAAAAAAAAAAEA"
+      },
+      "parkCount": 1216,
+      "downloadBytes": 1473420,
+      "installedBytes": 5478200,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/on-ottawa-1.0.0/on-ottawa-1.0.0.zip",
+      "sha256": "d576ab6b689c00b1c9d5dc5df783499ddbb29503323ff137852ada65dedf2d00"
+    },
+    {
       "id": "on-toronto",
       "name": "Toronto",
       "groups": [
@@ -1352,6 +1412,37 @@
       "installedBytes": 2595524,
       "url": "https://github.com/Scylidose/sillage-zones/releases/download/qc-couronne-sud-1.2.6/qc-couronne-sud-1.2.6.zip",
       "sha256": "7ab12faa3ab7c8aa05394e6f0138c811ee7e59ca78d9e4f6688889d003249eb9"
+    },
+    {
+      "id": "qc-gatineau",
+      "name": "Gatineau (Outaouais)",
+      "groups": [
+        "Canada",
+        "Québec",
+        "Outaouais"
+      ],
+      "country": "Canada",
+      "region": "Québec",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        -75.908351,
+        45.378877,
+        -75.344812,
+        45.599124
+      ],
+      "zoneCount": 6,
+      "footprint": {
+        "cols": 96,
+        "rows": 54,
+        "cells": "AA7gAAAAAAAAAAAAAB/gAAAAAAAAAAAAAD/wAAAAAAAAAAAAAH/4AAAAAAAAAAAAAP/8AAAAAAAAAAAAAf/8AAAAAAAAAAAAB//uAAAAAAAAAAAAH//7AAAAAAAAAAAAH///gAAAAAAAAAAAP///0AAAAAAAAAAAP////gAAAAAAAAAAP////8AAAAAAAAAAf/3//8AAAAAAAAAAf////8AAAAAAAAAAf///38AAAAAAAAAAf////yAAAAAAAAAAf/7//sAAAAAAAAAAf////uAAAAAAAAAAf/////AAAAAAAAAAf////xwAAAAAAAAA/v/j/vwAAAAAAAAA///j//6AAAAAAAAA7/fn//9+AAAAAAAA//AH+/+AAAAAAAAA//APJ////gAAAAAABfAaH////YAAAAAAAAACH////AgAAAAAAAAAH////lQAAAAAAAAAf/////oAAAAAAAAAf/////8AAAAAAAAAf////+/AAAAAAAAAf//////wAAAAAAAAf//////4AAAAAAAA///////8AAAAAAAA////////4AAAAAAAAP//////poAAAAAAAP//////wP4AAAAAAP///////7/AAAAAAP/////////4AAAAAP/////////HAAAAAP////8AP//7AAAAAD///v8AAP//AAAAAAA///8AAP//AAAAAAAAP/8AAP//AAAAAAAAAD8AAP/+AAAAAAAAAAIAA//+AAAAAAAAAAIAA+/+AAAAAAAAAAIAAf/+AAAAAAAAAAIAAe/+AAAAAAAAAAAAAe/+AAAAAAAAAAAAAe/+AAAAAAAAAAAAAc/+AAAAAAAAAAAAAD/+AAAAAAAAAAAAABAA"
+      },
+      "parkCount": 334,
+      "downloadBytes": 387516,
+      "installedBytes": 1325183,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/qc-gatineau-1.0.0/qc-gatineau-1.0.0.zip",
+      "sha256": "beffff12ad4ed8eee197f7848614a332e056fb7d56996c6c3907bc05e4c27900"
     },
     {
       "id": "qc-joliette",
