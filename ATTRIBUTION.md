@@ -8,6 +8,8 @@ The boundary data in this repository is derived from:
   [Open Database License](https://opendatacommons.org/licenses/odbl/) (ODbL).
 - **Données ouvertes de la Ville de Montréal** — arrondissement boundaries.
 - **Données Québec / Statistics Canada** — municipal boundaries.
+- **NYC Open Data** (NYC Department of City Planning) — New York's 2020
+  Neighborhood Tabulation Areas, and the boroughs drawn as their union.
 
 Two files describe rather than delimit, and come from Wikimedia:
 

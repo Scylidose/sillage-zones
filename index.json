@@ -151,6 +151,36 @@
       "sha256": "8d17fc8a1d705a70bb60d6f1dacfb4bf338a1dfb2809fc0f1a2d035214c83bac"
     },
     {
+      "id": "es-alava",
+      "name": "Alava",
+      "groups": [
+        "Espagne",
+        "Pays basque"
+      ],
+      "country": "Espagne",
+      "region": "Pays basque",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        -3.287011,
+        42.471496,
+        -2.232869,
+        43.21695
+      ],
+      "zoneCount": 56,
+      "footprint": {
+        "cols": 96,
+        "rows": 93,
+        "cells": "AAAAAAAAAAEAAAAAAAAAAAAAAAOAAAAAAAAAAAAAADGzxgAAAAAAAAAAAD/7/gAAAAAAAAAAAH/9/gAAAAAAAAAAAf/9/wAAAAAAAAAABv///4AAAAAAAAAAA////4AAAAAAAAAAA////4AAAAAAAAAAA////4AAAAAAAAAgAf///8AAAAAAAAAgAf///4AAAAAAAABwAf///4AAAAAAAAB8Af//54AAAAAAAAA+Af//44AAAAAAAAAeAf//A4AAAAAAAAA+D///AAAAAAAAAABeH///AAAAAAAAAAD+P///wAAAAAAAAAB/////4AAAAAAAAAD/////8DQAAAAAAAf////n8B4AAAAAAA///+AD+B+gAAAAAA///8AD/v/gAAAAAB/+D0AH///gAAAAAA/+AADz///AAAAAAB/8AADz//8AAAAAAB/8AAH///+AAAAAAP/wAAP///+AAAAAEP/gAAP///+AAAAAH//AAAD///8AAAAAf/8AAAB///8AAAAAP/8AAAB///8AAAADf/wAAAA////gAAAD//8AAAA////4AAAD//8AAAG////4AAc7//8AAAH////4AAP///8AAD/////wAAP///+AA///9//wAAH///+AD//////wAAf////////////4AA/////////////4AAf////////////4AAf//////+/////8Agf////////////+BAf//////////f//DgP////7////////HgH/////////////PzD/////7+/////+f/j////////////+//z////////////+//z////////////+f//////////////8f7/f///////v///4H/yA///////P///gD/gAf//////P///AD/gAf/////+f///AB/gAH/////kf//4AB+AAD/////z///wABAAAH/////z///AAAAAA///////v/YAAAAAA/////x8OQAAAAAAD/////p8AAAAAAAAB/////rwAAAAAAAAAD////t4AAAAAAAAAG////94AAAAAAABAH/////4AAAAAAA/AH/////+AAAAAAD/x/////+/gAAAAAAfw///+SI/wAAAAAAf4///AAB/wAAAAAAf6//8AAA/4AAAAAAf//+AAAD/4AAAAAAf//8AAAD/wAAAAAAf//4AAAH/wAAAAAA///wAAAD/wAAAAAAf//gAAABwgAAAAAAP//AAAAAAAAAAAAAP/+AAAAAAAAAAAAB///AAAAAAAAAAAAD///AAAAAAAAAAAAD///gAAAAAAAAAAAB///gAAAAAAAAAAAB//+wAAAAAAAAAAAB5P/gAAAAAAAAAAAAwH/gAAAAAAAAAAAAAA/gAAAAAAAAAAAAAA/AAAAAAAAAAAAAAA+AAAAAAAAAAAAAAA8AAAAAAAAAAAAAAAsAAAAAAAAAAAAAAAgAAAAAAAAAAAAAABAAAAAAAAAAAA"
+      },
+      "parkCount": 10284,
+      "downloadBytes": 1548629,
+      "installedBytes": 7705474,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/es-alava-1.0.0/es-alava-1.0.0.zip",
+      "sha256": "6d3dcab30ae37624f7b37ff09febbdde856c73f8b323844ebc2cc209967ff79d"
+    },
+    {
       "id": "es-asturias",
       "name": "Principauté des Asturies",
       "groups": [
@@ -211,6 +241,36 @@
       "sha256": "48cf3551e36502e8f36c3ff151e61f2104af3e7efc2e41d369582e182ecf9aaf"
     },
     {
+      "id": "es-bizkaia",
+      "name": "Biscaye",
+      "groups": [
+        "Espagne",
+        "Pays basque"
+      ],
+      "country": "Espagne",
+      "region": "Pays basque",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        -3.450912,
+        42.981653,
+        -2.41272,
+        43.45686
+      ],
+      "zoneCount": 121,
+      "footprint": {
+        "cols": 96,
+        "rows": 60,
+        "cells": "AAAAAAOAAAAAAAAAAAAAAAf4AAAAAAAAAAAAAA/gAAAAAAAAAAAAAH/gAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA4AAAAiMAAAAAAAAA8AAAO/8AAAAAAAAA4AAH//4AAAAAAAAAAAEf//4AAAAAAAAAAAP///wAAAAAAAAAAAf///gAAAAAAAAAAA////gAAAAAAAAAAB////wAAAAAAAAAAD//////AAAAAAAAAP//////8AAAAAAAAH//////8AAAAAAAAH//////8AAAAAAAAD//////8AAAAAAAAB//////8AGAAAAAAA//////8AHAAAAQAB//////8AH4AAA+AB//////8AP8AAB/wD//////4AP+AAB/4B//////8AP/gFn/8H//////+AP/4P//8H//////+Af/8f//8P//////+Af/7///9P//////+AP/x///7///////8Af/5///3///////8Af/x///////////8g//x//////7/////wf/4////////////4D/w////////////8B/wf///////////8A/8////////////+Af/////////////+AD/////////////+AD/9//v////////8ADYB///////////8AAAAH//////////8AAAAD//v///////+AAAAD///////////AAAAD//////////+AAAAD/5////////4AAAAH/z////////gAAAADfD////////gAAAAAcD///////+AAAAAAAH///////8AAAAAAAP//////+4AAAAAAAD//////+AAAAAAAAA////9/kAAAAAAAAAf///98AAAAAAAAAAP///94AAAAAAAAAAB///4IAAAAAAAAAAD///wAAAAAAAAAAAD///AAAAAAAAAAAAAYA+AAAAAAAAAAAAAAAOAAAAAAAAAAAAAAACAAAAA"
+      },
+      "parkCount": 6734,
+      "downloadBytes": 1304829,
+      "installedBytes": 5743971,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/es-bizkaia-1.0.0/es-bizkaia-1.0.0.zip",
+      "sha256": "56a68cc642051f546085465d8dac6ad6b060e888f4c4dfdbdbaaead71773ce6f"
+    },
+    {
       "id": "es-cantabria",
       "name": "Cantabrie",
       "groups": [
@@ -239,6 +299,36 @@
       "installedBytes": 7085168,
       "url": "https://github.com/Scylidose/sillage-zones/releases/download/es-cantabria-1.0.3/es-cantabria-1.0.3.zip",
       "sha256": "ff7b8e85ce4ef972fe5a9f6d164263761d8f4504c8253dcc0c6121a3ffc3f59e"
+    },
+    {
+      "id": "es-gipuzkoa",
+      "name": "Guipuscoa",
+      "groups": [
+        "Espagne",
+        "Pays basque"
+      ],
+      "country": "Espagne",
+      "region": "Pays basque",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        -2.602712,
+        42.895074,
+        -1.729398,
+        43.395926
+      ],
+      "zoneCount": 92,
+      "footprint": {
+        "cols": 96,
+        "rows": 75,
+        "cells": "AAAAAAMAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAD4AAAAAAAAAAAAAAH8AAAAAAAAAAAAAAH8AAAAAAAAAAAAAAf+AAAAAAAAAAAAAB//jgAAAAAAAAAAAD//j/AAAAAAAAgAA/////gAAAAAAAgDz/////gAAAAAAPjv//////wAAAAAAPv///////wAAAAAA////////+/gAAAAA//////////wAAAAAf/////////4AAAAA//////////4AAAAAf/////////4AAAAAH/////////wAAAAAB/////////wAAAAAAfv///////wAAAAAAf////////4AAAAAAf////////4AAAAAAP////////8AAAAAAP////////8AAAAAAP////////8AAAAAAf////////8AAAAAA/////////+AAAAAAf//////9//gAAAAA//////////4AAAAAb/////////4AAAAAB//////////AAAAAB//////////gAAAAB//////////wAAAAB//////////4AAAAA////+/////4AAAAB//////////8AAAAB//////////+AAAAB//////////8AAAAB//////////4AAAAB//////////4AAAAD//////////8AAAAAf/////////4AAAAA//////////4AAAAA//////////4AAAAAf/////////4AAAAAf/////////8AAAAA//////////8AAAAB//////////90AAAA//////////9kAAAAD//////////lgAAAB//////////vwAAAB///////////4AAAA///////////+AAAA+//////////+AAAAf//3///////+AAAAP//////////+AAAAP//////////+AAAAf//7////////AAAA////////////AAAA/3//8Z//////8AAA/7Af4A///////AAAfwADoAP/9///+AAAPAAAAAA/////+AAAGAAAAAAPP///+AAAAAAAAAAAf///+AAAAAAAAAAAH3//8AAAAAAAAAAAAD//4AAAAAAAAAAAAA//gAAAAAAAAAAAAAf+AAAAAAAAAAAAAAP/AAAAAAAAAAAAAAP/AAAAAAAAAAAAAAD+AAAAAAAAAAAAAAA/AAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAAA"
+      },
+      "parkCount": 4303,
+      "downloadBytes": 920657,
+      "installedBytes": 3869236,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/es-gipuzkoa-1.0.0/es-gipuzkoa-1.0.0.zip",
+      "sha256": "84839a908340da40216a0c5f15490e2ef26f9122b2e9191d4c439a7e32260202"
     },
     {
       "id": "es-girona",
@@ -359,6 +449,36 @@
       "installedBytes": 7416394,
       "url": "https://github.com/Scylidose/sillage-zones/releases/download/es-malaga-1.1.7/es-malaga-1.1.7.zip",
       "sha256": "af4d791768fa759dd04ee2887b1fd7690569be58b640af4179b5ea334428155f"
+    },
+    {
+      "id": "es-navarra",
+      "name": "Navarre",
+      "groups": [
+        "Espagne",
+        "Navarre"
+      ],
+      "country": "Espagne",
+      "region": "Navarre",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        -2.499944,
+        41.909894,
+        -0.72334,
+        43.314946
+      ],
+      "zoneCount": 276,
+      "footprint": {
+        "cols": 89,
+        "rows": 96,
+        "cells": "AAAAAAABzAAAAAAAAAAAAAP/AAAAAAAAAAAAAf+AAAAAAAAAAAAz/+AAAAAAAAAAAD//+AAAAAAAAAAAv/+8AAAAAAAAAAP///8AAAAAAAAAA////4AAAAAAAAAD////4AAAAAAAAAHv///4AAAAAAAAAP////wAAAAAAAAAf///8AAAAAAAAAAf///4AAAAAAAAAAf///wAAAAAAAAAAd///AAAAAAAAAAA/f/8AAAAAAAAAAAAf/4AAAAAAAAAAAB//wAAAAAAAAAAAD//wAAAAAAAAAAAH//AAAAAAAAAAAAP/8AAAAAAAAAAAL//4AAAAAAAAAAA///4AAAAAAAAAAL///wAAAAAAAAAAPf//gAAAAAAAAAAf///AAAAAAAAAAD////AAAAAAAAAAH///+AAAAAAAAAA////+AAAAAAAAAD////+AAAAAAAAGP////+AAAAAAAAP/////4AAAAAAAAf/////gAAAAAAAD//////gAAAAAACj//////AIAAAAAP//////+AYAAAAAf//////+AHAAAAD////////AOAAAH////////+AIAAAf////////8AAAAA/////////4AAAAA/////////wAAAAB/////////gAAAAD/////////oAAAAH/////////4AAABP/3///////wAAAOf/////////wAAAf//////////wAAAP//7///////AAAAf/3////////AAAAcP/////////+AAAAP7////////8AAAA+f////////4AAADef////////4AAAH8/////////+AAAH4/3///////+AAAE9/3///////+AAAH/f////////+AAAf///////////AAA8c///+//////AAAAn/////////8AAAO//////v///8AAA///////P///wAAB///////////gAAH//////9fn//gAAP//////+/P//gAAf///3///+///AAA////f//////+AAB/////////+f+AAD/////////+//wADX/f////7/8//AAAH/////////oOAAAP////////8AAAAAD////////wAAAAAH///////4AAAAAAP//////+gAAAAAAf//////4AAAAAAAf////h7AAAAAAAA//9/8DgAAAAAAAA////4GAAAAAAAAAf///gMAAAAAAAAAf///wcAAAAAAAAAf///wEAAAAAAAAAf/f/gAAAAAAAAAB////AAAAAAAAAAD/z//AAAAAAAAAAH/s/+AAAAAAAAAAP/g/+AAAAAAAAAAf/j/8AAAAAAAAAAv///4AAAAAAAAAAD///wAAAAAAAAAAD///gAAAAAAAAAAH/H+AAAAAAAAAAAH+PAAAAAAAAAAAAD8MAAAAAAAAAAAABwAAAAAAA"
+      },
+      "parkCount": 8258,
+      "downloadBytes": 3152671,
+      "installedBytes": 12574799,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/es-navarra-1.0.0/es-navarra-1.0.0.zip",
+      "sha256": "cb3f0a42d902fbbfce19901ad074be6295ef3c79626bd71fc4951849275e1859"
     },
     {
       "id": "es-tarragona",
@@ -539,6 +659,36 @@
       "installedBytes": 19687528,
       "url": "https://github.com/Scylidose/sillage-zones/releases/download/fr-deux-sevres-1.0.1/fr-deux-sevres-1.0.1.zip",
       "sha256": "6734ac4d3ed090152ad3f6dfa194e263c705e6bba1b19c63bfcfdff8ff63f7f5"
+    },
+    {
+      "id": "fr-essonne",
+      "name": "Essonne",
+      "groups": [
+        "France",
+        "Île-de-France"
+      ],
+      "country": "France",
+      "region": "Île-de-France",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        1.914458,
+        48.284585,
+        2.585303,
+        48.776128
+      ],
+      "zoneCount": 194,
+      "footprint": {
+        "cols": 87,
+        "rows": 96,
+        "cells": "ALyAAAAAAAAAAAAB/4AAAAAAAAAAAA//+QAAAAAAAAAAH//5+ACAAAAAAAA////gAYAAAAAAAD///8QDWA+AAAAAP///+A/wf4AAAAB////wD/D/AAAAAH/+/+Bf4/wAAAAB////4f//+AAAAAf////n////gAAAD////9////8AAAAP/////////gAAAB//+//////9AAAAP/////////wAAAAf////////8AAAAP///f/////wAAAA//////////AAAAP//////////gAAD//////////+AAAP3/+/////f/gAAB//////////+QAAP///////////ABH////////////AP////////////4B////////////+AP////////////gA////////////4AH///////////+AA////////////wAD///////////8AB////////////wAP///////////+AB////////////gA////////////+AH////////////AA////////////8AD////////////gAP///////////8AB////////////wAP///////////+AA/////////f//4AH////////////AAf/////f//v//4AD///////////+AAf///////3v//gAB///////////8AAF///////////gAAP//////////+AAP///////////wAH////////+//+AA/////////3//wAH////////+v/+AA+D////////f/4AAAf//////////gAAD/////////+sAAAP+z///////vgAAB//+//////94AAAH//////////AAAAf/////////+AAAH/////9////4AAA///////////AAAH//////////8AAAH////////+/AAAAf/v//////vgAAAH/////////8AAAB//////////gAAAf/////////4AAAD/////v//9/4AAAf//////////AAAf////////3/8AAD////////9//gAAf///////+//4AAA///////////AAAH/9/////v//4AAA///////9///0AAH///////7+//gAAP//////+////AABL//////////wAAAf/////9///iAAAA//////3//4AAAAH////////+AAAAAf///////7wAAAAD//////7/4AAAAAf/////97/AAAAABf////wnf4AAAAAf////+AB/AAAAAD///+fwAA4AAAAAZ//+T+AAAAAAAAAN//wcQAAAAAAAAB///BAAAAAAAAAAB//wAAAAAAAAAAAC/8AAAAAAAAAAAAH8AAAAAAAAAAAAA+AAAAAAAAAAAAAMAAAAAAAA"
+      },
+      "parkCount": 5164,
+      "downloadBytes": 1660614,
+      "installedBytes": 6565161,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/fr-essonne-1.0.0/fr-essonne-1.0.0.zip",
+      "sha256": "157b01f0c7a467aca8614a5ce47b269f0804c09622bcf0b3cdab37d6c03434cb"
     },
     {
       "id": "fr-gard",
@@ -811,6 +961,36 @@
       "sha256": "34c9ee6ca9326040409b3ce96710b6992a2646d7bf4e88503bf6c66942c453fc"
     },
     {
+      "id": "fr-seine-et-marne",
+      "name": "Seine-et-Marne",
+      "groups": [
+        "France",
+        "Île-de-France"
+      ],
+      "country": "France",
+      "region": "Île-de-France",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        2.392329,
+        48.120146,
+        3.559221,
+        49.117886
+      ],
+      "zoneCount": 507,
+      "footprint": {
+        "cols": 74,
+        "rows": 96,
+        "cells": "EABwAAAAAAAAA+c+DAAAAAAAAH//44AAAAAAAB//+PAAAAAAAAD//z/AAAAAAAA//v/wAAAAAAAP///+AAAAAAAD////4AAAAAAA/////gAAAAAAP////4AAAAAAH/////AAAAAAD/////wAAAAAB//////AAAAAD//////gAAAAA//////4AAAAAP/////8AAAAAD//////AAAAAA//////wAAAAAf/////8AAAAAP//////gAAAAD//////4AAAAAP///f/+AAAAAB//////gAAAAAf///9H/wAAAAD///+P1/vhwAAP////////8AAD/////v1//IAAH/////8//+AAB//f//+d3/AAA//////77/gAAf//////n/8AAH///9///+PAAB/////////wAAf////////4AAH////////+AAB/////////4AAP/////////AAH/////////wAB9////////4AAf+///////+wAH/////////+AB//////////gAP/////////4AA/////////8AA//////////gAH/////////+AA//////////AA//////////+AP//////////gA/////////7gAP/////////IAH/////////wAB/////////4AAD////////+AAA/////////wAAP////////8AAH/////////AAA/////////wAAP////////8AAB////////+AAAf////////AAAD////////AAAA///////9wAAA/9//////4AAAH////////4AAB////////+AAAf///////8AAAH////////+AAD/////////wAA/////////oAAP///v////4AADH///////8AAB//3/////8AAAf/f/////+AAAD////////AAAA//9/////wAAAH///////sAAAB/7/////wAAAAf//3///8AAAAH//////4AAAAD//////eAAAAB//////3gAAAAf///f//gAAAAD/////+YAAAAA7///H/8AAAAAf///uf+AAAAAf///9/+AAAAAB//////wAAAAAf/////8AAAAAD//////gAAAAB//////wAAAAAP7Hv//8AAAAAB8D4m/8AAAAAAPAIAA/gAAAAAAAAAAPwAAAAAAAAAABAAAAA"
+      },
+      "parkCount": 9596,
+      "downloadBytes": 3811927,
+      "installedBytes": 14518770,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/fr-seine-et-marne-1.0.0/fr-seine-et-marne-1.0.0.zip",
+      "sha256": "45d6eed56a57ee512cefd4217c09af9a443ba12d531bf91238065da18a9c6e0d"
+    },
+    {
       "id": "fr-seine-saint-denis",
       "name": "Seine-Saint-Denis",
       "groups": [
@@ -841,6 +1021,36 @@
       "sha256": "23f52615186b2454414f7ea234ded596fbffaaf5111cbb8505806e070b48fcc3"
     },
     {
+      "id": "fr-val-d-oise",
+      "name": "Val-d'Oise",
+      "groups": [
+        "France",
+        "Île-de-France"
+      ],
+      "country": "France",
+      "region": "Île-de-France",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        1.607759,
+        48.909156,
+        2.595037,
+        49.241431
+      ],
+      "zoneCount": 183,
+      "footprint": {
+        "cols": 96,
+        "rows": 49,
+        "cells": "AAAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAADAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAD8AAAAAAAAAAAAAAP/AAAAAAAAAAAAAAP/GB+AAAAAAAAAAAf/+j/AAAAAAAAAAAf/v//4AAAAAAAAAA/////4AAAAAAAAAD/////8AAAAAAAAAP/////+AAAAAAACAP//////AAAAAAAH0P//////wAAAAgAP9v//////QAAAAYB/////////AAAAAYP/////////4AAAA4f/f///////4AAAA8//////////8ABQAf///////////AHwAf//////////+AH/A///////////8AP/B///////////+gf/z///////////+f//////////////+f//////////////8f////////9/////4P////////9////+wP////////9////wwH/////////////4wD////////+////4AD/////////f///AAB////////////6AAD/////////7974AAB//////////X8gAAB/////////H/IAAAB/////////A/AAAAA//9w3///fg+AAAAA/30ABn//BAcAAAAA/igAAD/6AAYAAAAA/gAAAA+IAAAAAAAAeAAAAAeAAAAAAAAAeAAAAAGAAAAAAAAA/AAAAAAAAAAAAAAAPAAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      },
+      "parkCount": 4508,
+      "downloadBytes": 1048661,
+      "installedBytes": 4319681,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/fr-val-d-oise-1.0.0/fr-val-d-oise-1.0.0.zip",
+      "sha256": "9158719859d1fbb9c46f490ff5271abb3a1573da958e8b677accda217b9fa23d"
+    },
+    {
       "id": "fr-val-de-marne",
       "name": "Val-de-Marne",
       "groups": [
@@ -869,6 +1079,66 @@
       "installedBytes": 1624806,
       "url": "https://github.com/Scylidose/sillage-zones/releases/download/fr-val-de-marne-1.0.3/fr-val-de-marne-1.0.3.zip",
       "sha256": "e8d92370c90864d1e9f642f59d9aa6d000539dbd44b6002c9eb8e3276f987c28"
+    },
+    {
+      "id": "fr-yvelines",
+      "name": "Yvelines",
+      "groups": [
+        "France",
+        "Île-de-France"
+      ],
+      "country": "France",
+      "region": "Île-de-France",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        1.446244,
+        48.438601,
+        2.229217,
+        49.085397
+      ],
+      "zoneCount": 259,
+      "footprint": {
+        "cols": 77,
+        "rows": 96,
+        "cells": "AAAAAAB4AAAAAAAAAAAP8AAAAAAAAAAAf4AAAAAAAAAAB/gAAAAAAAAAAf/AAAAAAAAAAA/+AAAAAAAAAAD//AAAAAAAAAAH/+AAAAAAAAAAP/8AAAAAAAAAA//4AAAAAAAAAB//4AAAAAAAAAH//wAAAAAAAAAH//wAAAAAAAAAf//4AAAAAAAAAf//QAAAAAAAAA//8AAAAAAAAAB//wAAAAAAAAAH//h4AAAAAAAAf///wAAAAAAAA////gAAAAAAA/////gAAAAAAB/////AAAAAAAD/////AAAAAAAH////+AAAAAAAH////8AAAAAAAP////+AAAAAAb/////8AAAAAA//////wAAAAAB/////fAAAAAAH/////+AAAAAAf//f//wAAAAAD//////gAAAAAP//////AAAAAA///////AAAAAA///////AAAAAB//////+AAAAAD//////2AAAAAP///////wAAAA////////wAAAB//////3/gAAAD///+////gAAAD///3////AAAADv/+////+AAAAH7//////8AAAAH///////5AAAAH///////+AAAAf///////+AAAB///////9/wAAf//e//////gAAf/f///////cAB//////////4AD//////+e//gAH/////////+AAP////3////wAAf/////////AAAf///////36AAA/7///////gAAB/////////AAAD////////+AAAD////////8AAAf////////4AAA////////94AAA/////////gAAH/////////gAA/////////2AAA/////////uAAB////////+8AAD////9//+/4AAP//////7//8AA//////////+AA//////////8AD/////////v4A///////////wB////////f//gD///////93/vgH///////7//vAf//////////gA////////v//gB////P//////AB////9f////+A7////+//59/4D////f/P/n9+AD///////+f7wAD//////9z73wAH/+p////vgPgAP///////+ABAA//z///53wAAAD//3///z4AAAAH/v////HgAAAAf/v7///CAAAAA/3/+6/+AAAAAB3//5B/8AAAAABD//6APwAAAAAAF//4APAAAAAAAIPPAAMAAAAAAAQGAAAAAAAAAA"
+      },
+      "parkCount": 5949,
+      "downloadBytes": 1858173,
+      "installedBytes": 7243675,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/fr-yvelines-1.0.0/fr-yvelines-1.0.0.zip",
+      "sha256": "e77aa599b1f85b12d62b0334f1e5a0b187091c7f3b48735dc3b66a9349ca16a2"
+    },
+    {
+      "id": "gb-londres",
+      "name": "Londres",
+      "groups": [
+        "Royaume-Uni",
+        "Angleterre"
+      ],
+      "country": "Royaume-Uni",
+      "region": "Angleterre",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        -0.510375,
+        51.28676,
+        0.334016,
+        51.691859
+      ],
+      "zoneCount": 33,
+      "footprint": {
+        "cols": 96,
+        "rows": 74,
+        "cells": "AAAAAAAIAAAAAAAAAAAAAAAcAAHwAAAAAAAAAAB+ABnwAAAAAAAAAAD/AB/wAAAAAAAAAAD/gB/wAAAAAAAAAAD/gB/wAAAAAAAAAAD/8B/4AAAAAAAMAAH/+D/+AAAAAAAGAMP/+P//AAAAAAAGAOf/////AAAAAAAHAH//////AAAAAAAHAH//////wAAAAAAHgH//////wAAAAAADwP//////wAAAAAADwf//////4AAAAAAD4///////4AAAAAAB8///////4AAAAAAB////////4AAAAAAB////////4AAAAAAH////////8AAAAAAP////////8AAAAAAf////////8AAAAAI/////////4AAAAAP/////////4AAAAAP/////////4AAAAB//////////4AAAAN//////////+AAAAf///9//////+AAAAf/3/////////AAAA////////////gAAA//+/////////4AAD//9/////////4AAP+/v/8f//////8AA///7//v//////8AAf///+n///////8AAf///+n3//////iAAf///P//v/r///AAAL////////f///cAAHv//////9bAf/fAAH///////za8v+/AAH3/////y+f/tw/wADv/////////wH/gAP///////////f/0AP/////////////0AP/////////////8AP//////////////wP///////////////P//////////////+H////////f/////+D/////////33///8H///////+//////8D///+//////////gD////f//5//////AP///////5//////AP///////9/////+Af///////9/////+AP///////9//7//+AP/////////////4Af/////////+P//8Af/////////8H//4AOYH///////wA//4AIAB//////fwAQ/gAQAAf/////vgAABAAAAAP/////vgAAAAAAAAAH////HgAAAAAAAAAB////gAAAAAAAAAAA////gAAAAAAAAAAA////wAAAAAAAAAAAC/f/wAAAAAAAAAAADf//4AAAAAAAAAAAAP/74AAAAAAAAAAAAH//4AAAAAAAAAAAAH/6AAAAAAAAAAAAAAHgAAAAAAA"
+      },
+      "parkCount": 14557,
+      "downloadBytes": 2174414,
+      "installedBytes": 9422306,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/gb-londres-1.0.0/gb-londres-1.0.0.zip",
+      "sha256": "938ba997098436a19195de11f00f8d2714c40ae954a81c1c3615ab44b89b14bf"
     },
     {
       "id": "hk-hong-kong",
@@ -1811,6 +2081,36 @@
       "installedBytes": 2065292,
       "url": "https://github.com/Scylidose/sillage-zones/releases/download/tw-taipei-ville-1.0.0/tw-taipei-ville-1.0.0.zip",
       "sha256": "9168682363cdc3f7613e6095c716b665deb58fd0385830d270a702c4522ee3fc"
+    },
+    {
+      "id": "us-new-york",
+      "name": "New York",
+      "groups": [
+        "États-Unis",
+        "New York"
+      ],
+      "country": "États-Unis",
+      "region": "New York",
+      "version": "1.0.0",
+      "formatVersion": 1,
+      "cellSizeM": 200,
+      "bbox": [
+        -74.255591,
+        40.496134,
+        -73.700009,
+        40.915533
+      ],
+      "zoneCount": 267,
+      "footprint": {
+        "cols": 96,
+        "rows": 96,
+        "cells": "YAAAAAAAAAAAAAAA/AAAAAAAAAAAAAAA/gAAAAAAAAAAAAAA/yAAAAAAAAAAAAAAf/AAAAAAAAAAAAAAH/wAAAAAAAAAAAAAP/4AAAAAAAAAAAAAP/+AAAAAAAAAAAAAP//IAAAAAAAAAAAAP//0AAAAAAAAAAAAP//wAAAAAAAAAAAAP//7AAAAAwAAAAAAH///gAAAAcAAAAAADf//wAAAAfAAAAAAAP//4AAAAP8AAAAAAP//8AAAABPAAAAAAP//+AAAAADwAAAAAH///AAfgAAeAAAAAKf/9gA//wAPgAAAAH//7wAY/AOD4AAAAH///wAP/6OAPgAAAH///4AP//+Aj+AAAD///8AP//+AB/8AAD///+Af/5+AA0+AAD///+B//+UAGC+AAD///8P//94AEC+AAH///cP///4AEZgAAB///4f///xAsYAAAH///wf///xgMIAAAH//7wf///4gYFAAAHv//wf//+8AYDgAAD///wf///+AQH4AABu/3wP///+gAf8AAAyA/wP///9QB/+AAAAADgH///77H/+AAAAAAAB////////gAAAAAAB/v///n//wAAAAAAB////////gAAAAAAAf///////gAAAAAAA////////gAAAAAAB////////gAAAAAAB//////7/gAAAAAAB////////wAAAAAACf///////wAAAAAADf///////gAAAAAAAP///////gAAAAAAQP///////gAAAAAABnf//////gAAAAAABwf//////gAAAAAAB/P//////gAAAAAAB/v7/////gAAAAAAA/v//////gAAAAAAA/n//////4AAAAAAA/n///f/f+AAAAAAA/n//+///+AAAAAAA/j//+////AAAAAAAfn///////AAAAAAAf3///////AAAAAAAfz///////AAAAAAAf5//////+AAAAAAAP///7///8AAAAAAAP9//x///wAAAAAAAH+f/7//3gAAAAAAAH/f/7//nAAAAAAAAD/X7j//GAAAAAAAAD/Lon//AAAAAAAAAB39zH/+AAAAAAAAAB/mHDfxAAAAAAAAAA/2EDPiAAAAAAAAAA/3QAEAAAAAAAAAAAf3jgAAAAAAAAAAAAP//kgAAAAAAAAAAAP//e5AAAAAAAAAAAH//+/gAAAAAAAAAAH////AAAAAAAAAAAH//+8AAAAAAAAAAADv//8AAAAAAAAAAABv//8AAAAAAAAAAAB/3/8EAAAAAAAAAAB/+/8MAAAAAAAAAAB///8MAAAAAAAAAAA///8pAAAAAAAAAAA///+oAAAAAAAAAAAd//5wAAAAAAAAAAAP//7wAAAAAAAAAAAP//6YAAAAAAAAAAAO///oAAAAAAAAAAAD3//oAAAAAAAAAAAD///wAAAAAAAAAAAD//+AAAAAAAAAAAAD//wAAAAAAAAAAAAD//AAAAAAAAAAAAAB//AAAAAAAAAAAAAB/GAAAAAAAAAAAAAB4EAAAAAAAAAAAAABgAAAAA"
+      },
+      "parkCount": 2016,
+      "downloadBytes": 1575606,
+      "installedBytes": 5360000,
+      "url": "https://github.com/Scylidose/sillage-zones/releases/download/us-new-york-1.0.0/us-new-york-1.0.0.zip",
+      "sha256": "45ab15e6a01e7a4ab1559645fa060a99a2ed3b323a854d35ca35850c2d4ae44d"
     },
     {
       "id": "vn-ha-giang",
