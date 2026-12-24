@@ -1,6 +1,6 @@
 # Bali
 
-Pack `id-bali` · version 1.0.0 · grille 200 m · Indonésie › Bali
+Pack `id-bali` · version 1.1.0 · grille 200 m · Indonésie › Bali
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `id-bali` · version 1.0.0 · grille 200 m · Indonésie › Bali
 | Arrondissements et quartiers | 0 |
 | Îles | 9 |
 | Parcs | 2 404 |
+| Repères pratiques | 14 969 |
+| Lignes de transport en commun | 15 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

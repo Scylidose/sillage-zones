@@ -1,6 +1,6 @@
 # Loir-et-Cher
 
-Pack `fr-loir-et-cher` · version 1.0.1 · grille 200 m · France › Centre-Val de Loire
+Pack `fr-loir-et-cher` · version 1.1.0 · grille 200 m · France › Centre-Val de Loire
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-loir-et-cher` · version 1.0.1 · grille 200 m · France › Centre-Val
 | Arrondissements et quartiers | 0 |
 | Îles | 12 |
 | Parcs | 8 749 |
+| Repères pratiques | 3 808 |
+| Lignes de transport en commun | 75 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

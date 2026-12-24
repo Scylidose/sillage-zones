@@ -1,6 +1,6 @@
 # Communauté de Madrid
 
-Pack `es-madrid` · version 1.0.2 · grille 200 m · Espagne › Communauté de Madrid
+Pack `es-madrid` · version 1.1.0 · grille 200 m · Espagne › Communauté de Madrid
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `es-madrid` · version 1.0.2 · grille 200 m · Espagne › Communauté de 
 | Arrondissements et quartiers | 21 |
 | Îles | 0 |
 | Parcs | 9 118 |
+| Repères pratiques | 40 879 |
+| Lignes de transport en commun | 1 463 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

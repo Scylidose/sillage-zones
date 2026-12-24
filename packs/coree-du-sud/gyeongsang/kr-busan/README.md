@@ -1,6 +1,6 @@
 # Busan
 
-Pack `kr-busan` · version 1.0.0 · grille 200 m · Corée du Sud › Gyeongsang
+Pack `kr-busan` · version 1.1.0 · grille 200 m · Corée du Sud › Gyeongsang
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `kr-busan` · version 1.0.0 · grille 200 m · Corée du Sud › Gyeongsang
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 1 219 |
+| Repères pratiques | 5 841 |
+| Lignes de transport en commun | 24 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

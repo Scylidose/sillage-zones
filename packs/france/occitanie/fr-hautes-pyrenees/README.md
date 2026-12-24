@@ -1,6 +1,6 @@
 # Hautes-Pyrénées
 
-Pack `fr-hautes-pyrenees` · version 1.0.3 · grille 200 m · France › Occitanie
+Pack `fr-hautes-pyrenees` · version 1.1.0 · grille 200 m · France › Occitanie
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-hautes-pyrenees` · version 1.0.3 · grille 200 m · France › Occitan
 | Arrondissements et quartiers | 0 |
 | Îles | 10 |
 | Parcs | 23 771 |
+| Repères pratiques | 3 468 |
+| Lignes de transport en commun | 103 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

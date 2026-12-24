@@ -1,6 +1,6 @@
 # Province de Gérone
 
-Pack `es-girona` · version 1.0.5 · grille 200 m · Espagne › Catalogne
+Pack `es-girona` · version 1.1.0 · grille 200 m · Espagne › Catalogne
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `es-girona` · version 1.0.5 · grille 200 m · Espagne › Catalogne
 | Arrondissements et quartiers | 0 |
 | Îles | 9 |
 | Parcs | 6 799 |
+| Repères pratiques | 10 549 |
+| Lignes de transport en commun | 230 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

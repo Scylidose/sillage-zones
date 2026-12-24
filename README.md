@@ -30,6 +30,8 @@ correction — or a whole new city — reaches users without an app release.
 | `parks.geojson` | used by the park challenges |
 | `cell-totals.json` | cells per zone — the denominator of every percentage |
 | `restricted-cells.json` | restricted cell ids, subtracted from those denominators |
+| `utilities.json.gz` | optional. Practical places from OpenStreetMap — drinking water, toilets, shelters, shops… — imported on install, so the app has no Overpass query to make here |
+| `transit.json.gz` | optional. Public transport lines with their stops, and the metro map |
 
 Two invariants matter, and the app enforces both by refusing to load a pack that
 breaks them:

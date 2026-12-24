@@ -1,6 +1,6 @@
 # Province de Barcelone
 
-Pack `es-barcelona` · version 1.0.6 · grille 200 m · Espagne › Catalogne
+Pack `es-barcelona` · version 1.1.0 · grille 200 m · Espagne › Catalogne
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `es-barcelona` · version 1.0.6 · grille 200 m · Espagne › Catalogne
 | Arrondissements et quartiers | 0 |
 | Îles | 14 |
 | Parcs | 19 021 |
+| Repères pratiques | 42 608 |
+| Lignes de transport en commun | 1 602 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

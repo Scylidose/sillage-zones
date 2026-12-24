@@ -1,6 +1,6 @@
 # Couronne Sud (Montérégie)
 
-Pack `qc-couronne-sud` · version 1.2.6 · grille 200 m · Canada › Québec › Grand Montréal
+Pack `qc-couronne-sud` · version 1.3.0 · grille 200 m · Canada › Québec › Grand Montréal
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `qc-couronne-sud` · version 1.2.6 · grille 200 m · Canada › Québec �
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 587 |
+| Repères pratiques | 1 777 |
+| Lignes de transport en commun | 189 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

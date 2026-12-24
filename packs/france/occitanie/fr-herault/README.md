@@ -1,6 +1,6 @@
 # Hérault
 
-Pack `fr-herault` · version 1.0.7 · grille 200 m · France › Occitanie
+Pack `fr-herault` · version 1.1.0 · grille 200 m · France › Occitanie
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-herault` · version 1.0.7 · grille 200 m · France › Occitanie
 | Arrondissements et quartiers | 0 |
 | Îles | 17 |
 | Parcs | 11 039 |
+| Repères pratiques | 19 397 |
+| Lignes de transport en commun | 535 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

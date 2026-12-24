@@ -1,6 +1,6 @@
 # Ottawa
 
-Pack `on-ottawa` · version 1.0.0 · grille 200 m · Canada › Ontario › Ottawa
+Pack `on-ottawa` · version 1.1.0 · grille 200 m · Canada › Ontario › Ottawa
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `on-ottawa` · version 1.0.0 · grille 200 m · Canada › Ontario › Otta
 | Arrondissements et quartiers | 24 |
 | Îles | 0 |
 | Parcs | 1 216 |
+| Repères pratiques | 13 046 |
+| Lignes de transport en commun | 357 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

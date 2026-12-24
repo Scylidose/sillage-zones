@@ -1,6 +1,6 @@
 # Paris
 
-Pack `fr-paris` · version 1.0.2 · grille 200 m · France › Île-de-France
+Pack `fr-paris` · version 1.1.0 · grille 200 m · France › Île-de-France
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-paris` · version 1.0.2 · grille 200 m · France › Île-de-France
 | Arrondissements et quartiers | 20 |
 | Îles | 0 |
 | Parcs | 1 805 |
+| Repères pratiques | 41 885 |
+| Lignes de transport en commun | 710 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

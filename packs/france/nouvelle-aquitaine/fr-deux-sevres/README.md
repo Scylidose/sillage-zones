@@ -1,6 +1,6 @@
 # Deux-Sèvres
 
-Pack `fr-deux-sevres` · version 1.0.1 · grille 200 m · France › Nouvelle-Aquitaine
+Pack `fr-deux-sevres` · version 1.1.0 · grille 200 m · France › Nouvelle-Aquitaine
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-deux-sevres` · version 1.0.1 · grille 200 m · France › Nouvelle-Aq
 | Arrondissements et quartiers | 0 |
 | Îles | 8 |
 | Parcs | 7 319 |
+| Repères pratiques | 3 158 |
+| Lignes de transport en commun | 94 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

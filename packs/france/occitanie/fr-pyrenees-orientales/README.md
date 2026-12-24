@@ -1,6 +1,6 @@
 # Pyrénées-Orientales
 
-Pack `fr-pyrenees-orientales` · version 1.1.7 · grille 200 m · France › Occitanie
+Pack `fr-pyrenees-orientales` · version 1.2.0 · grille 200 m · France › Occitanie
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-pyrenees-orientales` · version 1.1.7 · grille 200 m · France › Occ
 | Arrondissements et quartiers | 0 |
 | Îles | 12 |
 | Parcs | 3 448 |
+| Repères pratiques | 8 484 |
+| Lignes de transport en commun | 339 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

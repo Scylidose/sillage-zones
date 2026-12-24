@@ -1,6 +1,6 @@
 # Tokyo (23 arrondissements)
 
-Pack `jp-tokyo` · version 1.0.0 · grille 200 m · Japon › Kantō
+Pack `jp-tokyo` · version 1.1.0 · grille 200 m · Japon › Kantō
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `jp-tokyo` · version 1.0.0 · grille 200 m · Japon › Kantō
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 8 577 |
+| Repères pratiques | 45 982 |
+| Lignes de transport en commun | 1 629 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

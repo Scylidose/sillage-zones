@@ -1,6 +1,6 @@
 # Toronto
 
-Pack `on-toronto` · version 1.0.2 · grille 200 m · Canada › Ontario › Grand Toronto
+Pack `on-toronto` · version 1.1.0 · grille 200 m · Canada › Ontario › Grand Toronto
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `on-toronto` · version 1.0.2 · grille 200 m · Canada › Ontario › Gra
 | Arrondissements et quartiers | 25 |
 | Îles | 0 |
 | Parcs | 1 743 |
+| Repères pratiques | 21 829 |
+| Lignes de transport en commun | 687 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

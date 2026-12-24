@@ -1,6 +1,6 @@
 # Bouches-du-Rhône
 
-Pack `fr-bouches-du-rhone` · version 1.0.1 · grille 200 m · France › Provence-Alpes-Côte d'Azur
+Pack `fr-bouches-du-rhone` · version 1.1.0 · grille 200 m · France › Provence-Alpes-Côte d'Azur
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-bouches-du-rhone` · version 1.0.1 · grille 200 m · France › Proven
 | Arrondissements et quartiers | 0 |
 | Îles | 4 |
 | Parcs | 5 038 |
+| Repères pratiques | 17 494 |
+| Lignes de transport en commun | 1 173 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

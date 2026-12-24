@@ -1,6 +1,6 @@
 # Aude
 
-Pack `fr-aude` · version 1.0.7 · grille 200 m · France › Occitanie
+Pack `fr-aude` · version 1.1.0 · grille 200 m · France › Occitanie
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-aude` · version 1.0.7 · grille 200 m · France › Occitanie
 | Arrondissements et quartiers | 0 |
 | Îles | 10 |
 | Parcs | 4 526 |
+| Repères pratiques | 5 970 |
+| Lignes de transport en commun | 268 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

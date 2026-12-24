@@ -1,6 +1,6 @@
 # Val-de-Marne
 
-Pack `fr-val-de-marne` · version 1.0.3 · grille 200 m · France › Île-de-France
+Pack `fr-val-de-marne` · version 1.1.0 · grille 200 m · France › Île-de-France
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-val-de-marne` · version 1.0.3 · grille 200 m · France › Île-de-Fr
 | Arrondissements et quartiers | 0 |
 | Îles | 3 |
 | Parcs | 2 003 |
+| Repères pratiques | 12 051 |
+| Lignes de transport en commun | 403 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

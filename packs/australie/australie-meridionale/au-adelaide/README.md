@@ -1,6 +1,6 @@
 # Adélaïde
 
-Pack `au-adelaide` · version 1.0.0 · grille 200 m · Australie › Australie-Méridionale
+Pack `au-adelaide` · version 1.1.0 · grille 200 m · Australie › Australie-Méridionale
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `au-adelaide` · version 1.0.0 · grille 200 m · Australie › Australie-M
 | Arrondissements et quartiers | 467 |
 | Îles | 0 |
 | Parcs | 2 994 |
+| Repères pratiques | 10 073 |
+| Lignes de transport en commun | 201 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

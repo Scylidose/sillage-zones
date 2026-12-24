@@ -1,6 +1,6 @@
 # Sydney (centre)
 
-Pack `au-sydney-centre` · version 1.0.0 · grille 200 m · Australie › Nouvelle-Galles du Sud
+Pack `au-sydney-centre` · version 1.1.0 · grille 200 m · Australie › Nouvelle-Galles du Sud
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `au-sydney-centre` · version 1.0.0 · grille 200 m · Australie › Nouvel
 | Arrondissements et quartiers | 270 |
 | Îles | 0 |
 | Parcs | 4 525 |
+| Repères pratiques | 23 283 |
+| Lignes de transport en commun | 604 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

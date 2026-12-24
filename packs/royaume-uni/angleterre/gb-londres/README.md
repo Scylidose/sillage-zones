@@ -1,6 +1,6 @@
 # Londres
 
-Pack `gb-londres` · version 1.0.0 · grille 200 m · Royaume-Uni › Angleterre
+Pack `gb-londres` · version 1.1.0 · grille 200 m · Royaume-Uni › Angleterre
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `gb-londres` · version 1.0.0 · grille 200 m · Royaume-Uni › Angleterre
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 14 557 |
+| Repères pratiques | 60 635 |
+| Lignes de transport en commun | 2 028 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

@@ -1,6 +1,6 @@
 # Alava
 
-Pack `es-alava` · version 1.0.0 · grille 200 m · Espagne › Pays basque
+Pack `es-alava` · version 1.1.0 · grille 200 m · Espagne › Pays basque
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `es-alava` · version 1.0.0 · grille 200 m · Espagne › Pays basque
 | Arrondissements et quartiers | 0 |
 | Îles | 7 |
 | Parcs | 10 284 |
+| Repères pratiques | 3 237 |
+| Lignes de transport en commun | 220 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

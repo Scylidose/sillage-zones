@@ -1,6 +1,6 @@
 # Biscaye
 
-Pack `es-bizkaia` · version 1.0.0 · grille 200 m · Espagne › Pays basque
+Pack `es-bizkaia` · version 1.1.0 · grille 200 m · Espagne › Pays basque
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `es-bizkaia` · version 1.0.0 · grille 200 m · Espagne › Pays basque
 | Arrondissements et quartiers | 8 |
 | Îles | 0 |
 | Parcs | 6 734 |
+| Repères pratiques | 12 880 |
+| Lignes de transport en commun | 356 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

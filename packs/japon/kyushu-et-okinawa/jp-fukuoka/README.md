@@ -1,6 +1,6 @@
 # Fukuoka
 
-Pack `jp-fukuoka` · version 1.0.0 · grille 200 m · Japon › Kyūshū et Okinawa
+Pack `jp-fukuoka` · version 1.1.0 · grille 200 m · Japon › Kyūshū et Okinawa
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `jp-fukuoka` · version 1.0.0 · grille 200 m · Japon › Kyūshū et Okin
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 3 839 |
+| Repères pratiques | 4 751 |
+| Lignes de transport en commun | 100 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

@@ -1,6 +1,6 @@
 # Laval
 
-Pack `qc-laval` · version 1.2.7 · grille 200 m · Canada › Québec › Grand Montréal
+Pack `qc-laval` · version 1.3.0 · grille 200 m · Canada › Québec › Grand Montréal
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `qc-laval` · version 1.2.7 · grille 200 m · Canada › Québec › Grand
 | Arrondissements et quartiers | 14 |
 | Îles | 0 |
 | Parcs | 354 |
+| Repères pratiques | 1 896 |
+| Lignes de transport en commun | 114 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

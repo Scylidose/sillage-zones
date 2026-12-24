@@ -1,6 +1,6 @@
 # Agglomération de Québec
 
-Pack `qc-quebec-agglo` · version 1.0.7 · grille 200 m · Canada › Québec › Grand Québec
+Pack `qc-quebec-agglo` · version 1.1.0 · grille 200 m · Canada › Québec › Grand Québec
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `qc-quebec-agglo` · version 1.0.7 · grille 200 m · Canada › Québec �
 | Arrondissements et quartiers | 6 |
 | Îles | 0 |
 | Parcs | 478 |
+| Repères pratiques | 3 788 |
+| Lignes de transport en commun | 52 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

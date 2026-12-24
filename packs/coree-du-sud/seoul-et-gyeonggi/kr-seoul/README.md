@@ -1,6 +1,6 @@
 # Séoul
 
-Pack `kr-seoul` · version 1.0.0 · grille 200 m · Corée du Sud › Séoul et Gyeonggi
+Pack `kr-seoul` · version 1.1.0 · grille 200 m · Corée du Sud › Séoul et Gyeonggi
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `kr-seoul` · version 1.0.0 · grille 200 m · Corée du Sud › Séoul et 
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 3 798 |
+| Repères pratiques | 61 861 |
+| Lignes de transport en commun | 488 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

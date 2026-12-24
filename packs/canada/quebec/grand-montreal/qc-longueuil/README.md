@@ -1,6 +1,6 @@
 # Agglomération de Longueuil
 
-Pack `qc-longueuil` · version 1.2.7 · grille 200 m · Canada › Québec › Grand Montréal
+Pack `qc-longueuil` · version 1.3.0 · grille 200 m · Canada › Québec › Grand Montréal
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `qc-longueuil` · version 1.2.7 · grille 200 m · Canada › Québec › G
 | Arrondissements et quartiers | 11 |
 | Îles | 0 |
 | Parcs | 522 |
+| Repères pratiques | 2 518 |
+| Lignes de transport en commun | 92 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

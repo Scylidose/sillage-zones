@@ -1,6 +1,6 @@
 # Haute-Garonne
 
-Pack `fr-haute-garonne` · version 1.0.3 · grille 200 m · France › Occitanie
+Pack `fr-haute-garonne` · version 1.1.0 · grille 200 m · France › Occitanie
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `fr-haute-garonne` · version 1.0.3 · grille 200 m · France › Occitanie
 | Arrondissements et quartiers | 0 |
 | Îles | 18 |
 | Parcs | 18 969 |
+| Repères pratiques | 15 487 |
+| Lignes de transport en commun | 599 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

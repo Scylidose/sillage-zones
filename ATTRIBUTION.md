@@ -11,6 +11,15 @@ The boundary data in this repository is derived from:
 - **NYC Open Data** (NYC Department of City Planning) — New York's 2020
   Neighborhood Tabulation Areas, and the boroughs drawn as their union.
 
+Two files say what stands inside a territory, and come from **OpenStreetMap**
+too (same licence), read from the [Geofabrik](https://download.geofabrik.de/)
+extracts:
+
+- `utilities.json.gz` — practical places: drinking water, toilets, shelters,
+  benches, viewpoints, shops, cafés, restaurants, lodging, artworks, memorials,
+  book exchanges and remarkable trees.
+- `transit.json.gz` — public transport lines with their stops, and the metro map.
+
 Two files describe rather than delimit, and come from Wikimedia:
 
 - `zone-info.json` — each zone's item, names, population and area from

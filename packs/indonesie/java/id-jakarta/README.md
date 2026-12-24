@@ -1,6 +1,6 @@
 # Jakarta
 
-Pack `id-jakarta` · version 1.0.0 · grille 200 m · Indonésie › Java
+Pack `id-jakarta` · version 1.1.0 · grille 200 m · Indonésie › Java
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `id-jakarta` · version 1.0.0 · grille 200 m · Indonésie › Java
 | Arrondissements et quartiers | 0 |
 | Îles | 6 |
 | Parcs | 1 548 |
+| Repères pratiques | 6 185 |
+| Lignes de transport en commun | 455 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

@@ -1,6 +1,6 @@
 # Province de Tarragone
 
-Pack `es-tarragona` · version 1.0.3 · grille 200 m · Espagne › Catalogne
+Pack `es-tarragona` · version 1.1.0 · grille 200 m · Espagne › Catalogne
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `es-tarragona` · version 1.0.3 · grille 200 m · Espagne › Catalogne
 | Arrondissements et quartiers | 0 |
 | Îles | 10 |
 | Parcs | 5 000 |
+| Repères pratiques | 9 011 |
+| Lignes de transport en commun | 228 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

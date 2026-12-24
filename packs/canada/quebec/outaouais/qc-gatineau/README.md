@@ -1,6 +1,6 @@
 # Gatineau (Outaouais)
 
-Pack `qc-gatineau` · version 1.0.0 · grille 200 m · Canada › Québec › Outaouais
+Pack `qc-gatineau` · version 1.1.0 · grille 200 m · Canada › Québec › Outaouais
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `qc-gatineau` · version 1.0.0 · grille 200 m · Canada › Québec › Ou
 | Arrondissements et quartiers | 5 |
 | Îles | 0 |
 | Parcs | 334 |
+| Repères pratiques | 1 371 |
+| Lignes de transport en commun | 26 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

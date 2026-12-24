@@ -1,6 +1,6 @@
 # Province de Málaga
 
-Pack `es-malaga` · version 1.1.7 · grille 200 m · Espagne › Andalousie
+Pack `es-malaga` · version 1.2.0 · grille 200 m · Espagne › Andalousie
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `es-malaga` · version 1.1.7 · grille 200 m · Espagne › Andalousie
 | Arrondissements et quartiers | 0 |
 | Îles | 9 |
 | Parcs | 4 589 |
+| Repères pratiques | 15 075 |
+| Lignes de transport en commun | 284 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

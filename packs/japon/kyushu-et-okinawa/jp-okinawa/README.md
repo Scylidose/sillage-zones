@@ -1,6 +1,6 @@
 # Okinawa (île principale)
 
-Pack `jp-okinawa` · version 1.0.0 · grille 200 m · Japon › Kyūshū et Okinawa
+Pack `jp-okinawa` · version 1.1.0 · grille 200 m · Japon › Kyūshū et Okinawa
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `jp-okinawa` · version 1.0.0 · grille 200 m · Japon › Kyūshū et Okin
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 4 872 |
+| Repères pratiques | 6 132 |
+| Lignes de transport en commun | 273 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

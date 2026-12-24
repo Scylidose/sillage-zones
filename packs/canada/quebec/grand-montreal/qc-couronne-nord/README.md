@@ -1,6 +1,6 @@
 # Couronne Nord (Laurentides–Lanaudière)
 
-Pack `qc-couronne-nord` · version 1.2.6 · grille 200 m · Canada › Québec › Grand Montréal
+Pack `qc-couronne-nord` · version 1.3.0 · grille 200 m · Canada › Québec › Grand Montréal
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `qc-couronne-nord` · version 1.2.6 · grille 200 m · Canada › Québec �
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 772 |
+| Repères pratiques | 2 479 |
+| Lignes de transport en commun | 150 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

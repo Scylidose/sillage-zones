@@ -1,6 +1,6 @@
 # Brisbane
 
-Pack `au-brisbane` · version 1.0.0 · grille 200 m · Australie › Queensland
+Pack `au-brisbane` · version 1.1.0 · grille 200 m · Australie › Queensland
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `au-brisbane` · version 1.0.0 · grille 200 m · Australie › Queensland
 | Arrondissements et quartiers | 194 |
 | Îles | 0 |
 | Parcs | 3 938 |
+| Repères pratiques | 10 935 |
+| Lignes de transport en commun | 562 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

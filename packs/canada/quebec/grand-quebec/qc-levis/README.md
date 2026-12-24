@@ -1,6 +1,6 @@
 # Lévis (Chaudière-Appalaches)
 
-Pack `qc-levis` · version 1.0.6 · grille 200 m · Canada › Québec › Grand Québec
+Pack `qc-levis` · version 1.1.0 · grille 200 m · Canada › Québec › Grand Québec
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `qc-levis` · version 1.0.6 · grille 200 m · Canada › Québec › Grand
 | Arrondissements et quartiers | 10 |
 | Îles | 0 |
 | Parcs | 230 |
+| Repères pratiques | 394 |
+| Lignes de transport en commun | 113 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

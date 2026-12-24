@@ -1,6 +1,6 @@
 # New York
 
-Pack `us-new-york` · version 1.0.0 · grille 200 m · États-Unis › New York
+Pack `us-new-york` · version 1.1.0 · grille 200 m · États-Unis › New York
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `us-new-york` · version 1.0.0 · grille 200 m · États-Unis › New York
 | Arrondissements et quartiers | 262 |
 | Îles | 0 |
 | Parcs | 2 016 |
+| Repères pratiques | 44 454 |
+| Lignes de transport en commun | 790 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

@@ -1,6 +1,6 @@
 # Melbourne (centre)
 
-Pack `au-melbourne-centre` · version 1.0.0 · grille 200 m · Australie › Victoria
+Pack `au-melbourne-centre` · version 1.1.0 · grille 200 m · Australie › Victoria
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `au-melbourne-centre` · version 1.0.0 · grille 200 m · Australie › Vic
 | Arrondissements et quartiers | 125 |
 | Îles | 0 |
 | Parcs | 2 990 |
+| Repères pratiques | 16 373 |
+| Lignes de transport en commun | 495 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

@@ -1,6 +1,6 @@
 # Taipei
 
-Pack `tw-taipei-ville` · version 1.0.0 · grille 200 m · Taïwan › Grand Taipei
+Pack `tw-taipei-ville` · version 1.1.0 · grille 200 m · Taïwan › Grand Taipei
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `tw-taipei-ville` · version 1.0.0 · grille 200 m · Taïwan › Grand Tai
 | Arrondissements et quartiers | 12 |
 | Îles | 0 |
 | Parcs | 1 790 |
+| Repères pratiques | 22 263 |
+| Lignes de transport en commun | 1 057 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 

@@ -1,6 +1,6 @@
 # Kuala Lumpur (vallée de Klang)
 
-Pack `my-kuala-lumpur` · version 1.0.0 · grille 200 m · Malaisie › Kuala Lumpur et Selangor
+Pack `my-kuala-lumpur` · version 1.1.0 · grille 200 m · Malaisie › Kuala Lumpur et Selangor
 
 > Généré par `scripts/build_pack_readme.py`. Ne pas éditer à la main : les nombres sont recalculés depuis les frontières du pack.
 
@@ -18,6 +18,8 @@ Pack `my-kuala-lumpur` · version 1.0.0 · grille 200 m · Malaisie › Kuala Lu
 | Arrondissements et quartiers | 0 |
 | Îles | 0 |
 | Parcs | 1 973 |
+| Repères pratiques | 14 202 |
+| Lignes de transport en commun | 166 |
 
 Une cellule appartenant à plusieurs zones (un arrondissement *et* sa ville) n'est comptée qu'une fois dans le total du territoire, mais apparaît dans chacune des zones ci-dessous.
 
